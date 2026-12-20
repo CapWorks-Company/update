@@ -1,12 +1,20 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.22",
-  "versionCode": 67,
+  "version": "12.23",
+  "versionCode": 68,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "12.23",
+      "versionCode": 68,
+      "date": "2026-12-20",
+      "notes": [
+        "Nouvel écran de chargement : mises à jour, événements, puis le jeu"
+      ]
+    },
     {
       "version": "12.22",
       "versionCode": 67,
