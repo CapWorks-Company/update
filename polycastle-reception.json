@@ -15,8 +15,8 @@
     {
       "id": "info_00001",
       "kind": "gift",
-      "title": "Lancement du mode en ligne 🚀",
-      "text": "PolyCastle fonctionne désormais en ligne ! \nVoici un petit cadeau pour fêter ça !",
+      "title": "Lancement du mode en ligne !",
+      "text": "PolyCastle fonctionne désormais en ligne !\nVoici un petit cadeau pour fêter ça !",
       "from": "2026-12-20",
       "account": false,
       "reward": {
@@ -28,7 +28,7 @@
   ],
   "events": [
     {
-      "id": "avent2026",
+      "id": "avent_2026",
       "kind": "calendar",
       "title": "Calendrier de Noël",
       "subtitle": "Un cadeau chaque jour jusqu'au 31 décembre !",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "id": "defis_hiver",
+      "id": "defis_00001",
       "kind": "challenge",
       "title": "Défis d'hiver",
       "subtitle": "Relève les défis pour gagner des récompenses",
@@ -146,6 +146,34 @@
           }
         }
       ]
+    },
+    {
+      "id": "scratch_00001",
+      "kind": "scratch",
+      "title": "Ticket à gratter",
+      "subtitle": "Ticket à gratter jusqu'au 31 décembre !",
+      "icon": "coin",
+      "color": "#e0b020",
+      "from": "2026-12-20",
+      "to": "2026-12-31",
+      "scratch": [
+        {
+          "label": "5000 or",
+          "weight": 5,
+          "gold": 5000
+        },
+        {
+          "label": "50 gemmes",
+          "weight": 2,
+          "gems": 50
+        },
+        {
+          "label": "Coffre d'or",
+          "chest": "gold",
+          "weight": 1
+        }
+      ],
+      "text": "Un ticket gratuit par jour."
     }
   ]
 }
