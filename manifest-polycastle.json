@@ -3,7 +3,7 @@
   "name": "Poly Castle",
   "version": "13.3",
   "versionCode": 78,
-  "minVersionCode": 0,
+  "minVersionCode": "13.3",
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
