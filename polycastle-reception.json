@@ -1,0 +1,21 @@
+{
+  "messages": [
+    {
+      "id": "noel2026",
+      "kind": "gift",
+      "title": "Joyeux Noël, Seigneur !",
+      "text": "Toute l'équipe CapWorks te souhaite de joyeuses fêtes. Voici un petit cadeau sous le sapin !",
+      "from": "2026-12-20",
+      "to": "2027-01-06",
+      "account": false,
+      "reward": { "gems": 150, "chest": "gold" }
+    },
+    {
+      "id": "info_editeur",
+      "kind": "info",
+      "title": "Nouveau : l'éditeur de village",
+      "text": "Réorganise ton village en un clin d'œil avec l'éditeur, et enregistre jusqu'à 3 plans différents !",
+      "from": "2026-12-20"
+    }
+  ]
+}

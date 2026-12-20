@@ -1,0 +1,96 @@
+{
+  "app": "polycastle",
+  "name": "Poly Castle",
+  "version": "12.19",
+  "versionCode": 64,
+  "minVersionCode": 0,
+  "url": "https://capworks.pages.dev/capplays/f/polycastle",
+  "date": "2026-12-20",
+  "updates": [
+    {
+      "version": "12.19",
+      "versionCode": 64,
+      "date": "2026-12-20",
+      "notes": [
+        "Nouveau menu en planche de bois, avec la boîte de réception",
+        "Fenêtre des paramètres toute neuve : sections, icônes, interrupteurs et curseurs"
+      ]
+    },
+    {
+      "version": "12.18",
+      "versionCode": 63,
+      "date": "2026-12-20",
+      "notes": [
+        "Nouveau menu : touche la roue pour Amis, Clan, Classement, Éditeur et Paramètres",
+        "Boîte de réception à gauche des amis",
+        "Barre du haut sans superposition sur les écrans étroits"
+      ]
+    },
+    {
+      "version": "12.17",
+      "versionCode": 62,
+      "date": "2026-12-20",
+      "notes": [
+        "Boîte de réception : cadeaux, messages et nouveautés",
+        "Cadeau de bienvenue pour les comptes CapWorks",
+        "Éditeur de village avec 3 plans",
+        "Décors complets autour de l'île selon le thème",
+        "Fenêtre de mise à jour : « Quitter le jeu » si elle est obligatoire"
+      ]
+    },
+    {
+      "version": "12.16",
+      "versionCode": 61,
+      "date": "2026-12-20",
+      "notes": [
+        "Plus de brouillard dans la zone de test"
+      ]
+    },
+    {
+      "version": "12.15",
+      "versionCode": 60,
+      "date": "2026-12-20",
+      "notes": [
+        "Nouveaux missiles : Grappin, Comète et d'autres",
+        "Nouveaux sorts : Rembobinage, Brume et d'autres",
+        "Nouveaux pouvoirs de missile",
+        "Nouvel écran de recherche en ligne",
+        "Le cercle de visée ne tombe plus dans l'eau par erreur",
+        "On peut viser un peu dans l'eau autour de l'île ennemie",
+        "Le jeu prévient quand une mise à jour est disponible"
+      ]
+    },
+    {
+      "version": "12.14",
+      "versionCode": 59,
+      "date": "2026-12-20",
+      "notes": [
+        "Murets et tour leurre retirés (or remboursé)",
+        "Javelot, Foreuse et Spectre retravaillés",
+        "Recherche en ligne plus patiente (30 s)",
+        "Pouvoirs plus faciles à toucher",
+        "Nouveau son et logo plus petit au démarrage"
+      ]
+    },
+    {
+      "version": "12.13",
+      "versionCode": 58,
+      "date": "2026-12-20",
+      "notes": [
+        "Dégâts ×3 : parties beaucoup plus courtes",
+        "Choix de la musique du village dans les réglages",
+        "Écran de recherche de sort sans superposition"
+      ]
+    },
+    {
+      "version": "12.12",
+      "versionCode": 57,
+      "date": "2026-12-19",
+      "notes": [
+        "Musiques en boucle qui reprennent où elles en étaient",
+        "Reflets des cartes plus doux",
+        "Fenêtres sans superposition"
+      ]
+    }
+  ]
+}
