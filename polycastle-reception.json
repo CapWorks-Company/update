@@ -11,6 +11,19 @@
       "reward": {
         "chest": "gold"
       }
+    },
+    {
+      "id": "info_00001",
+      "kind": "gift",
+      "title": "Lancement du mode en ligne 🚀",
+      "text": "PolyCastle fonctionne désormais en ligne ! \nVoici un petit cadeau pour fêter ça !",
+      "from": "2026-12-20",
+      "account": false,
+      "reward": {
+        "gems": 20,
+        "gold": 10000,
+        "chest": "silver"
+      }
     }
   ],
   "events": [
