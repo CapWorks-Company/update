@@ -1,12 +1,26 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.25",
-  "versionCode": 70,
+  "version": "12.26",
+  "versionCode": 71,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "12.26",
+      "versionCode": 71,
+      "date": "2026-12-20",
+      "notes": [
+        "6 nouvelles cartes Ultra : Colosse de pierre, Renaissance, Frappe orbitale, Supernova, Nuée et Singularité",
+        "Les aperçus des cartes montrent enfin l'effet de près (toupie, pluie de bombes, grappin…)",
+        "Le grappin vole droit et le bâtiment attrapé se balance au lieu de tourner",
+        "Le bélier roule couché sur ses roues",
+        "Nouvel effet d'ouverture des coffres : couvercle basculé et trésor qui déborde",
+        "Interface plus aérée et adaptée aux caméras frontales (Samsung A04s…)",
+        "Les notes de mise à jour ne sont plus dans la boîte de réception"
+      ]
+    },
     {
       "version": "12.25",
       "versionCode": 70,
