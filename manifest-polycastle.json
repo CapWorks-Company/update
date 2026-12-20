@@ -1,12 +1,20 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.20",
-  "versionCode": 65,
+  "version": "12.21",
+  "versionCode": 66,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "12.21",
+      "versionCode": 66,
+      "date": "2026-12-20",
+      "notes": [
+        "Cadeaux protégés : chaque cadeau ne se récupère qu'une fois par compte CapWorks, même sur un autre téléphone"
+      ]
+    },
     {
       "version": "12.20",
       "versionCode": 65,
