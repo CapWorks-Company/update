@@ -1,12 +1,24 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "13.0",
-  "versionCode": 75,
+  "version": "13.1",
+  "versionCode": 76,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "13.1",
+      "versionCode": 76,
+      "date": "2026-12-20",
+      "notes": [
+        "Nouveau : la Tour infinie ! Monte étage après étage, un Gardien et un coffre tous les 5 étages",
+        "Séries de victoires en classé : jusqu'à +75 % d'or, avec la flamme au-dessus d'ATTAQUER",
+        "Essaie les thèmes et les toits sur ton île avant de les acheter",
+        "Rediffusions en plein écran, avec Arrêter, Pause et Vitesse ×2",
+        "Menu plus propre sur les téléphones à encoche"
+      ]
+    },
     {
       "version": "13.0",
       "versionCode": 75,
