@@ -1,12 +1,22 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.23",
-  "versionCode": 68,
+  "version": "12.24",
+  "versionCode": 69,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "12.24",
+      "versionCode": 69,
+      "date": "2026-12-20",
+      "notes": [
+        "Correction : les boutons des paramètres et des fenêtres répondent de nouveau",
+        "Correction : les événements et les mises à jour s'affichent sur tous les téléphones",
+        "Poly Castle se joue en ligne : sans connexion, un écran demande de se reconnecter"
+      ]
+    },
     {
       "version": "12.23",
       "versionCode": 68,
