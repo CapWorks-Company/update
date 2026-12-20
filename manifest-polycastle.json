@@ -1,12 +1,25 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.29",
-  "versionCode": 74,
+  "version": "13.0",
+  "versionCode": 75,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "13.0",
+      "versionCode": 75,
+      "date": "2026-12-20",
+      "notes": [
+        "Poly Castle 13.0 : la plus grosse mise à jour !",
+        "Guerres de clans, 8 missiles, 7 sorts, 6 bâtiments et 3 héros de plus, et des combos",
+        "15 types d'événements, dont la roue de la fortune, la chasse au trésor et le ticket à gratter",
+        "Îles plus grandes : 42 × 42 cases au niveau maximum",
+        "Menu principal plus lisible, et un badge « Guerre » quand ton clan t'attend",
+        "Le bouton du héros se place à côté du lance-pierre"
+      ]
+    },
     {
       "version": "12.29",
       "versionCode": 74,
