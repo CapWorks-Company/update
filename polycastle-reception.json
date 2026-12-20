@@ -159,6 +159,29 @@
         "gold": 500
       },
       "text": "Bats Lutini chaque jour pour des récompenses inédites !"
+    },
+    {
+      "id": "bonus_00001",
+      "kind": "offer",
+      "title": "Bonus",
+      "subtitle": "Un petit bonus ?",
+      "icon": "x2",
+      "color": "#3ad86a",
+      "from": "2026-12-20",
+      "to": "2026-12-31",
+      "bonus": {
+        "what": "gold",
+        "mult": 2
+      },
+      "text": "Tout l'or gagné en bataille est doublé !",
+      "choice": [],
+      "offer": {
+        "name": "Pack de noël",
+        "chest": "star",
+        "gems": 10,
+        "gold": 500,
+        "price": 30
+      }
     }
   ]
 }
