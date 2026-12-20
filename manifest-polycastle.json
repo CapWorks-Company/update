@@ -1,12 +1,24 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "13.1",
-  "versionCode": 76,
+  "version": "13.2",
+  "versionCode": 77,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "13.2",
+      "versionCode": 77,
+      "date": "2026-12-20",
+      "notes": [
+        "Les Coffres deviennent les Trésors !",
+        "Nouveau : les Castles, à frapper jusqu'à ce qu'ils tombent, leur rareté brille à travers les fissures",
+        "Nouveau : les Étoiles, à maintenir pendant qu'un rituel s'assemble : plus l'anneau se remplit lentement, plus elle est rare",
+        "Étoiles en classé, Castles tous les 10 étages de la Tour, et les deux dans la boutique",
+        "Les fenêtres et l'écran de bataille remplissent tout l'écran"
+      ]
+    },
     {
       "version": "13.1",
       "versionCode": 76,
