@@ -1,12 +1,21 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.21",
-  "versionCode": 66,
+  "version": "12.22",
+  "versionCode": 67,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "12.22",
+      "versionCode": 67,
+      "date": "2026-12-20",
+      "notes": [
+        "Correction : toucher Paramètres dans le menu ne lance plus l'attaque",
+        "Les nouveaux événements apparaissent sans relancer le jeu"
+      ]
+    },
     {
       "version": "12.21",
       "versionCode": 66,
