@@ -1,12 +1,21 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "13.2",
-  "versionCode": 77,
+  "version": "13.3",
+  "versionCode": 78,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "13.3",
+      "versionCode": 78,
+      "date": "2026-12-20",
+      "notes": [
+        "Les cadeaux et les événements peuvent maintenant offrir de vrais packs : plusieurs trésors, des cartes et des points de Pass",
+        "Les trésors offerts arrivent toujours, même quand tes 8 emplacements sont pleins"
+      ]
+    },
     {
       "version": "13.2",
       "versionCode": 77,
