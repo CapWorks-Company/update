@@ -1,12 +1,25 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.19",
-  "versionCode": 64,
+  "version": "12.20",
+  "versionCode": 65,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "12.20",
+      "versionCode": 65,
+      "date": "2026-12-20",
+      "notes": [
+        "Batailles rééquilibrées : dégâts ×2 au lieu de ×3, Division et Fragmentation moins fortes",
+        "Perforation traverse jusqu'à 3 bâtiments",
+        "6 nouveaux missiles : Bobine Tesla, Cadeau piégé, Tirelire, Cactus explosif, Montgolfière, Cristal",
+        "7 nouveaux sorts : Faille, Souffle du dragon, Stalactites, Miroir, Coulée de lave, Anti-gravité, Lucioles",
+        "7 nouveaux pouvoirs : Téléportation, Zigzag, Pluie acide, Toupie, Mitraille, Paratonnerre, Encre",
+        "Événements : calendrier et défis, sous le bouton Coffres"
+      ]
+    },
     {
       "version": "12.19",
       "versionCode": 64,
