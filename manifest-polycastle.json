@@ -1,12 +1,50 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "12.26",
-  "versionCode": 71,
+  "version": "12.29",
+  "versionCode": 74,
   "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-20",
   "updates": [
+    {
+      "version": "12.29",
+      "versionCode": 74,
+      "date": "2026-12-20",
+      "notes": [
+        "L'île s'agrandit davantage à chaque niveau du donjon : 42 × 42 cases au niveau maximum (contre 38 × 38)"
+      ]
+    },
+    {
+      "version": "12.28",
+      "versionCode": 73,
+      "date": "2026-12-20",
+      "notes": [
+        "8 nouveaux missiles : Pigeon voyageur, Araignée mécanique, Ancre de galion, Ver des sables, Bulle de savon, Méduse électrique, Citrouille hantée, Bouteille à la mer",
+        "7 nouveaux sorts : Marée haute, Pluie de grenouilles, Pétrification, Grand échange, Tempête de sable, Tremplin, Arrêt du temps",
+        "6 nouveaux bâtiments : Canon à eau, Tour de l'alchimiste, Moulin géant, Trampoline royal, Pigeonnier, Arène des héros",
+        "3 nouveaux héros : Pirate, Druide et Ninja",
+        "Combos : électrocution, gel éclaté et incendie propagé par le vent",
+        "7 nouveaux types d'événements : cadeau, série, boîte mystère, au choix, ticket à gratter, compte à rebours et chasse au trésor (+ happy hour)",
+        "Pigeonnier : envoie chaque jour de l'or à tes amis"
+      ]
+    },
+    {
+      "version": "12.27",
+      "versionCode": 72,
+      "date": "2026-12-20",
+      "notes": [
+        "Guerres de clans : 48 h, 2 attaques par membre, une carte de l'archipel et de grosses récompenses",
+        "Caméra libre en bataille : deux doigts pour tourner, zoomer et se déplacer sur l'île adverse",
+        "5 nouveaux types d'événements : bonus, offre, boss, roue de la fortune et code secret",
+        "Nouvelle fenêtre des événements avec un badge coloré pour chacun",
+        "Toutes les icônes de sorts et de pouvoirs redessinées",
+        "Nouveaux sons pour gagner et ouvrir un coffre",
+        "Éditeur réparé : les boutons répondent et le bâtiment déplacé flotte",
+        "Le grappin est retiré du jeu",
+        "Pièces et icônes bien centrées, bouton du héros qui ne cache plus le lance-pierre"
+      ]
+    },
     {
       "version": "12.26",
       "versionCode": 71,
