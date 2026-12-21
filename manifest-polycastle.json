@@ -1,12 +1,26 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "14.5",
-  "versionCode": 90,
-  "minVersionCode": "14.5",
+  "version": "14.6",
+  "versionCode": 91,
+  "minVersionCode": 91,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-21",
   "updates": [
+    {
+      "version": "14.6",
+      "versionCode": 91,
+      "date": "2026-12-21",
+      "notes": [
+        "Nouveau : le deck de pouvoirs ! Choisis jusqu'à 4 pouvoirs avant la bataille (Attaquer, puis Modifier) : ils marchent avec tous les missiles et se rechargent quelques tours après usage, plus longtemps pour les plus puissants",
+        "Le Planeur freine et plane doucement vers ta cible : fini les tirs à la mer. L'Aimant vise le bâtiment le plus proche de ta cible et le Rebond reste sur l'île",
+        "La Bouteille à la mer lève une vraie vague géante qui déferle sur la côte, et la Marée haute envoie 4 vagues. Plusieurs missiles spéciaux frappent plus fort",
+        "Mes trésors : bouton Ouvrir tout, et plus aucune limite de coffres",
+        "Classé : tu affrontes toujours un adversaire dont le donjon a le même niveau que le tien",
+        "Recommencer à zéro efface vraiment tout et le réglage est de nouveau accessible",
+        "Correction : les carrés de lumière autour des étoiles et des coffres sur certains téléphones"
+      ]
+    },
     {
       "version": "14.5",
       "versionCode": 90,
@@ -364,5 +378,6 @@
         "Fenêtres sans superposition"
       ]
     }
-  ]
+  ],
+  "minVersion": "14.6"
 }
