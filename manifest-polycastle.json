@@ -1,12 +1,73 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "13.9",
-  "versionCode": 84,
-  "minVersionCode": 13.9,
+  "version": "14.5",
+  "versionCode": 90,
+  "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-21",
   "updates": [
+    {
+      "version": "14.5",
+      "versionCode": 90,
+      "date": "2026-12-21",
+      "notes": [
+        "La machine à brouillard entoure désormais ses voisins d'une épaisse fumée (une seule par île) : passe ton viseur dessus pour la dissiper",
+        "Le tutoriel peut se replier dans un petit cercle sur le bord de l'écran, et se rouvrir d'un geste",
+        "Correction : le sol des îles n'est plus hachuré sur certains téléphones"
+      ]
+    },
+    {
+      "version": "14.4",
+      "versionCode": 89,
+      "date": "2026-12-21",
+      "notes": [
+        "Les boutons Tourner sont maintenant l'un au-dessus de l'autre, sur le bord droit"
+      ]
+    },
+    {
+      "version": "14.3",
+      "versionCode": 88,
+      "date": "2026-12-21",
+      "notes": [
+        "Caméra plus simple sur l'île adverse : boutons Tourner et Recentrer, mouvements fluides",
+        "À deux doigts, un seul geste à la fois (tourner, zoomer ou glisser)",
+        "Nouvelle vitrine des thèmes : chaque thème est une petite île animée"
+      ]
+    },
+    {
+      "version": "14.2",
+      "versionCode": 87,
+      "date": "2026-12-21",
+      "notes": [
+        "Nouvel historique des récompenses : batailles, trésors, achats et cadeaux, jour par jour",
+        "Accessible depuis la Boîte de réception, les Trésors et les Paramètres"
+      ]
+    },
+    {
+      "version": "14.1",
+      "versionCode": 86,
+      "date": "2026-12-21",
+      "notes": [
+        "Nouveaux sons enregistrés : marteau, pièces, gemmes, cartes, achats, fanfares épique et légendaire",
+        "Les rayons de lumière des coffres, Castles et Étoiles remplissent tout l'écran",
+        "Correction : le bouton du héros répond à un simple appui",
+        "Les fissures restent dans les murs du Castle"
+      ]
+    },
+    {
+      "version": "14.0",
+      "versionCode": 85,
+      "date": "2026-12-21",
+      "notes": [
+        "Clans entièrement personnalisables : blason (forme, symbole, couleurs, motif), couleur, devise, entrée et trophées minimum",
+        "Rôles de clan : chef, adjoints et anciens",
+        "Castles : de 3 à 18 coups, plus il résiste plus il est rare",
+        "Bouton Passer et Tout passer, avec le bilan de tes gains",
+        "Les pièces, gemmes, trésors et cartes s'envolent jusqu'à leur compteur",
+        "Nouveau bandeau Acheté dans les Offres"
+      ]
+    },
     {
       "version": "13.9",
       "versionCode": 84,
