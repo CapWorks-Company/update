@@ -19,13 +19,6 @@
       }
     },
     {
-      "id": "info_editeur",
-      "kind": "info",
-      "title": "Nouveau : l'éditeur de village",
-      "text": "Réorganise ton village en un clin d'œil avec l'éditeur, et enregistre jusqu'à 3 plans différents !",
-      "from": "2026-12-20"
-    },
-    {
       "id": "cadeau_261221_3",
       "kind": "gift",
       "title": "Version 14.5",
@@ -236,34 +229,88 @@
   "shop": {
     "items": [
       {
-        "id": "pack2026_1",
-        "type": "pack",
+        "id": "chain2026_1",
+        "type": "chain",
         "from": "2026-12-21",
-        "cur": "free",
-        "price": 200,
-        "reward": {
-          "chests": [
-            {
-              "type": "star",
-              "rar": "4",
-              "n": 1
+        "steps": [
+          {
+            "cur": "gems",
+            "reward": {
+              "chests": [
+                {
+                  "type": "wood",
+                  "n": 1
+                }
+              ]
             },
-            {
-              "type": "castle",
-              "n": 1
-            },
-            {
-              "type": "legend",
-              "n": 1
+            "price": 50
+          },
+          {
+            "cur": "free",
+            "price": 100,
+            "reward": {
+              "chests": [
+                {
+                  "type": "star",
+                  "n": 3
+                }
+              ]
             }
-          ],
-          "gold": 5000,
-          "gems": 10,
-          "pass": 30
-        },
-        "limit": 1,
-        "name": "ProkéPack",
-        "desc": "Achète le ProkéPack pour des récompenses incroyables !"
+          },
+          {
+            "cur": "free",
+            "price": 30,
+            "reward": {
+              "chests": [
+                {
+                  "type": "castle",
+                  "rar": 2,
+                  "n": 3
+                }
+              ]
+            }
+          },
+          {
+            "cur": "gems",
+            "price": 30,
+            "reward": {
+              "chests": [
+                {
+                  "type": "legend",
+                  "n": 1
+                }
+              ]
+            }
+          },
+          {
+            "cur": "free",
+            "price": 400,
+            "reward": {
+              "gems": 20,
+              "chests": [
+                {
+                  "type": "castle",
+                  "n": 5,
+                  "rar": "2"
+                },
+                {
+                  "type": "star",
+                  "n": 5,
+                  "rar": "2"
+                },
+                {
+                  "type": "magic",
+                  "n": 1
+                }
+              ]
+            }
+          }
+        ],
+        "name": "Route Glorieuse",
+        "desc": "Ramasse les récompenses de la route glorieuse !",
+        "badge": "NOUVEAU",
+        "color": "#e69100",
+        "to": "2026-12-31"
       }
     ]
   },
@@ -281,18 +328,6 @@
       "once": false
     },
     {
-      "h": "zsmbq",
-      "note": "Coffre légendaire (code d'origine)",
-      "reward": {
-        "chests": [
-          {
-            "type": "legend",
-            "n": 1
-          }
-        ]
-      }
-    },
-    {
       "h": "8y8zbo",
       "note": "Pack de départ (code d'origine)",
       "reward": {
@@ -305,15 +340,6 @@
           }
         ]
       }
-    },
-    {
-      "reward": {
-        "pass": 10000,
-        "gems": 10,
-        "gold": 10
-      },
-      "h": "1qifkii",
-      "note": "Pass complet"
     }
   ]
 }
