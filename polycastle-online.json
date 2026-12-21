@@ -241,5 +241,45 @@
         "desc": "Achète le ProkéPack pour des récompenses incroyables !"
       }
     ]
-  }
+  },
+  "codes": [
+    {
+      "h": "1dme1np",
+      "action": "test",
+      "note": "Mode test (code d'origine)",
+      "once": false
+    },
+    {
+      "h": "6rjk8",
+      "action": "fps",
+      "note": "Compteur d'images (code d'origine)",
+      "once": false
+    },
+    {
+      "h": "zsmbq",
+      "note": "Coffre légendaire (code d'origine)",
+      "reward": {
+        "chests": [
+          {
+            "type": "legend",
+            "n": 1
+          }
+        ]
+      }
+    },
+    {
+      "h": "8y8zbo",
+      "note": "Pack de départ (code d'origine)",
+      "reward": {
+        "gold": 10000,
+        "gems": 100,
+        "chests": [
+          {
+            "type": "silver",
+            "n": 1
+          }
+        ]
+      }
+    }
+  ]
 }
