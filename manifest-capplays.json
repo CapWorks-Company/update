@@ -1,12 +1,12 @@
 {
   "app": "CapPlays",
-  "versionCode": 9,
-  "versionName": "1.6.1",
+  "versionCode": 10,
+  "versionName": "1.6.2",
   "date": "2026-12-21",
   "apk": "https://capworks.pages.dev/capplays/CapPlays.apk",
   "min": 0,
   "notes": [
-    "CapPlays vérifie toute seule ses mises à jour (adresse corrigée)",
+    "CapPlays vérifie toute seule ses mises à jour, même si GitHub est bloqué",
     "Les boutons changent tout de suite après une installation ou une désinstallation",
     "Machine à sous, succès, série de jours et plein d'animations"
   ]
