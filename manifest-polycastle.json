@@ -1,12 +1,41 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "14.6",
-  "versionCode": 91,
-  "minVersionCode": 91,
+  "version": "14.8",
+  "versionCode": 93,
+  "minVersionCode": 93,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-21",
   "updates": [
+    {
+      "version": "14.8",
+      "versionCode": 93,
+      "date": "2026-12-21",
+      "notes": [
+        "SURCHARGE : jauge pleine, combine tes 2 pouvoirs les plus forts en un seul tir !",
+        "Contre-pouvoirs : Bouclier éclair, Bourrasque ou Tir de barrage, à déclencher pendant le tir adverse (5e emplacement du deck)",
+        "Tournois entre amis à 4 ou 8 joueurs, avec tableau et coupe pour le champion",
+        "Défi de la semaine du clan : détruisez ensemble des bâtiments pour un coffre légendaire chacun",
+        "Chasse aux trésors en 3D : coffres cachés dans ton village, parfois enterrés sous une petite bosse à creuser, qui arrivent de 7 h à 18 h",
+        "Traces de tir personnalisées (Boutique > Thèmes) et décorations animées : Grande roue, Feux d'artifice, Manège",
+        "Enregistre tes plus belles parties dans « Mes rediffusions »",
+        "Nouveaux événements Quiz et Pinata, cadeaux surprises ou à heure fixe, codes du jour et trésors aléatoires"
+      ]
+    },
+    {
+      "version": "14.7",
+      "versionCode": 92,
+      "date": "2026-12-21",
+      "notes": [
+        "Offre des cadeaux à tes amis ! Un trésor ou une offre de la boutique, dans l'emballage de ton choix : ton ami le découvre dans son village et l'ouvre",
+        "Le deck de pouvoirs passe à une jauge de puissance : chaque tir la remplit (+2 avec les missiles communs), chaque pouvoir en coûte. Les pouvoirs sont bien plus spectaculaires",
+        "Achète des messages de bataille dans la boutique pour les envoyer à ton adversaire",
+        "Ouvertures de trésors plus animées : fontaine de pièces, suspense de rareté, cartes qui arrivent une à une",
+        "Équilibrage : Séisme, Blizzard, Éclipse, Ragnarök, Foudre, Division et Bouteille à la mer moins forts ; Colosse, Souffle du dragon et Frappe orbitale plus forts ; la Pluie acide ronge vraiment",
+        "Les compteurs de pièces et de gemmes passent par-dessus les fenêtres pendant les gains, et la musique légendaire continue jusqu'à ce que tu touches l'écran",
+        "Après l'achat d'un thème, retour à la boutique. Le deck et les boutons Tourner ne cachent plus les messages"
+      ]
+    },
     {
       "version": "14.6",
       "versionCode": 91,
@@ -379,5 +408,5 @@
       ]
     }
   ],
-  "minVersion": "14.6"
+  "minVersion": "14.8"
 }
