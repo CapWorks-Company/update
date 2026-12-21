@@ -211,62 +211,34 @@
   "shop": {
     "items": [
       {
-        "id": "chain2026_1",
-        "type": "chain",
+        "id": "pack2026_1",
+        "type": "pack",
         "from": "2026-12-21",
-        "steps": [
-          {
-            "cur": "free",
-            "reward": {
-              "gems": 20
+        "cur": "free",
+        "price": 200,
+        "reward": {
+          "chests": [
+            {
+              "type": "star",
+              "rar": "4",
+              "n": 1
+            },
+            {
+              "type": "castle",
+              "n": 1
+            },
+            {
+              "type": "legend",
+              "n": 1
             }
-          },
-          {
-            "cur": "gems",
-            "price": 100,
-            "reward": {
-              "chests": [
-                {
-                  "type": "star",
-                  "n": 1
-                }
-              ]
-            }
-          },
-          {
-            "cur": "gems",
-            "price": 300,
-            "reward": {
-              "chests": [
-                {
-                  "type": "castle",
-                  "n": 1,
-                  "rar": 2
-                }
-              ]
-            }
-          },
-          {
-            "cur": "free",
-            "reward": {
-              "chests": [
-                {
-                  "type": "star",
-                  "rar": "4",
-                  "n": 1
-                },
-                {
-                  "type": "star",
-                  "n": 4
-                }
-              ]
-            }
-          }
-        ],
-        "name": "Route de la gloire",
-        "desc": "Récupère chaque récompense de la route de la gloire !",
-        "badge": "NOUVEAU",
-        "color": "#00ffff"
+          ],
+          "gold": 5000,
+          "gems": 10,
+          "pass": 30
+        },
+        "limit": 1,
+        "name": "ProkéPack",
+        "desc": "Achète le ProkéPack pour des récompenses incroyables !"
       }
     ]
   }
