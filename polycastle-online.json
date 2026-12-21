@@ -308,7 +308,9 @@
     },
     {
       "reward": {
-        "pass": 100000
+        "pass": 10000,
+        "gems": 10,
+        "gold": 10
       },
       "h": "1qifkii",
       "note": "Pass complet"
