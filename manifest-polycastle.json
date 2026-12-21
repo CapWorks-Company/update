@@ -1,12 +1,49 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "13.3",
-  "versionCode": 78,
-  "minVersionCode": "13.3",
+  "version": "13.7",
+  "versionCode": 82,
+  "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "updates": [
+    {
+      "version": "13.7",
+      "versionCode": 82,
+      "date": "2026-12-21",
+      "notes": [
+        "Les boutons ne dépassent plus des cadres (boss, choix, paliers, Tour, clans)"
+      ]
+    },
+    {
+      "version": "13.6",
+      "versionCode": 81,
+      "date": "2026-12-21",
+      "notes": [
+        "Nouvelles cartes de paliers pour les événements Communauté, plus lisibles",
+        "La jauge s'ouvre directement sur la prochaine récompense à récupérer",
+        "Plus aucune récompense ne passe sous les boutons"
+      ]
+    },
+    {
+      "version": "13.5",
+      "versionCode": 80,
+      "date": "2026-12-21",
+      "notes": [
+        "Nouveaux événements Communauté : tous les joueurs remplissent une jauge commune",
+        "Plus la jauge monte, plus les récompenses sont folles, pour tout le monde !"
+      ]
+    },
+    {
+      "version": "13.4",
+      "versionCode": 79,
+      "date": "2026-12-21",
+      "notes": [
+        "Nouvel onglet Offres dans la Boutique : packs, offre du jour, lignées, sacs mystère et ventes flash",
+        "Les lignées : chaque achat débloque l'étape suivante",
+        "Un badge sur la Boutique quand de nouvelles offres arrivent"
+      ]
+    },
     {
       "version": "13.3",
       "versionCode": 78,
