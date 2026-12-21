@@ -1,412 +1,449 @@
 {
-  "app": "polycastle",
-  "name": "Poly Castle",
-  "version": "14.8",
-  "versionCode": 93,
-  "minVersionCode": 93,
-  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
-  "date": "2026-12-21",
-  "updates": [
-    {
-      "version": "14.8",
-      "versionCode": 93,
-      "date": "2026-12-21",
-      "notes": [
-        "SURCHARGE : jauge pleine, combine tes 2 pouvoirs les plus forts en un seul tir !",
-        "Contre-pouvoirs : Bouclier éclair, Bourrasque ou Tir de barrage, à déclencher pendant le tir adverse (5e emplacement du deck)",
-        "Tournois entre amis à 4 ou 8 joueurs, avec tableau et coupe pour le champion",
-        "Défi de la semaine du clan : détruisez ensemble des bâtiments pour un coffre légendaire chacun",
-        "Chasse aux trésors en 3D : coffres cachés dans ton village, parfois enterrés sous une petite bosse à creuser, qui arrivent de 7 h à 18 h",
-        "Traces de tir personnalisées (Boutique > Thèmes) et décorations animées : Grande roue, Feux d'artifice, Manège",
-        "Enregistre tes plus belles parties dans « Mes rediffusions »",
-        "Nouveaux événements Quiz et Pinata, cadeaux surprises ou à heure fixe, codes du jour et trésors aléatoires"
-      ]
-    },
-    {
-      "version": "14.7",
-      "versionCode": 92,
-      "date": "2026-12-21",
-      "notes": [
-        "Offre des cadeaux à tes amis ! Un trésor ou une offre de la boutique, dans l'emballage de ton choix : ton ami le découvre dans son village et l'ouvre",
-        "Le deck de pouvoirs passe à une jauge de puissance : chaque tir la remplit (+2 avec les missiles communs), chaque pouvoir en coûte. Les pouvoirs sont bien plus spectaculaires",
-        "Achète des messages de bataille dans la boutique pour les envoyer à ton adversaire",
-        "Ouvertures de trésors plus animées : fontaine de pièces, suspense de rareté, cartes qui arrivent une à une",
-        "Équilibrage : Séisme, Blizzard, Éclipse, Ragnarök, Foudre, Division et Bouteille à la mer moins forts ; Colosse, Souffle du dragon et Frappe orbitale plus forts ; la Pluie acide ronge vraiment",
-        "Les compteurs de pièces et de gemmes passent par-dessus les fenêtres pendant les gains, et la musique légendaire continue jusqu'à ce que tu touches l'écran",
-        "Après l'achat d'un thème, retour à la boutique. Le deck et les boutons Tourner ne cachent plus les messages"
-      ]
-    },
-    {
-      "version": "14.6",
-      "versionCode": 91,
-      "date": "2026-12-21",
-      "notes": [
-        "Nouveau : le deck de pouvoirs ! Choisis jusqu'à 4 pouvoirs avant la bataille (Attaquer, puis Modifier) : ils marchent avec tous les missiles et se rechargent quelques tours après usage, plus longtemps pour les plus puissants",
-        "Le Planeur freine et plane doucement vers ta cible : fini les tirs à la mer. L'Aimant vise le bâtiment le plus proche de ta cible et le Rebond reste sur l'île",
-        "La Bouteille à la mer lève une vraie vague géante qui déferle sur la côte, et la Marée haute envoie 4 vagues. Plusieurs missiles spéciaux frappent plus fort",
-        "Mes trésors : bouton Ouvrir tout, et plus aucune limite de coffres",
-        "Classé : tu affrontes toujours un adversaire dont le donjon a le même niveau que le tien",
-        "Recommencer à zéro efface vraiment tout et le réglage est de nouveau accessible",
-        "Correction : les carrés de lumière autour des étoiles et des coffres sur certains téléphones"
-      ]
-    },
-    {
-      "version": "14.5",
-      "versionCode": 90,
-      "date": "2026-12-21",
-      "notes": [
-        "La machine à brouillard entoure désormais ses voisins d'une épaisse fumée (une seule par île) : passe ton viseur dessus pour la dissiper",
-        "Le tutoriel peut se replier dans un petit cercle sur le bord de l'écran, et se rouvrir d'un geste",
-        "Correction : le sol des îles n'est plus hachuré sur certains téléphones"
-      ]
-    },
-    {
-      "version": "14.4",
-      "versionCode": 89,
-      "date": "2026-12-21",
-      "notes": [
-        "Les boutons Tourner sont maintenant l'un au-dessus de l'autre, sur le bord droit"
-      ]
-    },
-    {
-      "version": "14.3",
-      "versionCode": 88,
-      "date": "2026-12-21",
-      "notes": [
-        "Caméra plus simple sur l'île adverse : boutons Tourner et Recentrer, mouvements fluides",
-        "À deux doigts, un seul geste à la fois (tourner, zoomer ou glisser)",
-        "Nouvelle vitrine des thèmes : chaque thème est une petite île animée"
-      ]
-    },
-    {
-      "version": "14.2",
-      "versionCode": 87,
-      "date": "2026-12-21",
-      "notes": [
-        "Nouvel historique des récompenses : batailles, trésors, achats et cadeaux, jour par jour",
-        "Accessible depuis la Boîte de réception, les Trésors et les Paramètres"
-      ]
-    },
-    {
-      "version": "14.1",
-      "versionCode": 86,
-      "date": "2026-12-21",
-      "notes": [
-        "Nouveaux sons enregistrés : marteau, pièces, gemmes, cartes, achats, fanfares épique et légendaire",
-        "Les rayons de lumière des coffres, Castles et Étoiles remplissent tout l'écran",
-        "Correction : le bouton du héros répond à un simple appui",
-        "Les fissures restent dans les murs du Castle"
-      ]
-    },
-    {
-      "version": "14.0",
-      "versionCode": 85,
-      "date": "2026-12-21",
-      "notes": [
-        "Clans entièrement personnalisables : blason (forme, symbole, couleurs, motif), couleur, devise, entrée et trophées minimum",
-        "Rôles de clan : chef, adjoints et anciens",
-        "Castles : de 3 à 18 coups, plus il résiste plus il est rare",
-        "Bouton Passer et Tout passer, avec le bilan de tes gains",
-        "Les pièces, gemmes, trésors et cartes s'envolent jusqu'à leur compteur",
-        "Nouveau bandeau Acheté dans les Offres"
-      ]
-    },
-    {
-      "version": "13.9",
-      "versionCode": 84,
-      "date": "2026-12-21",
-      "notes": [
-        "Bouton Actualiser dans les Événements, la Boîte de réception et les Offres"
-      ]
-    },
-    {
-      "version": "13.8",
-      "versionCode": 83,
-      "date": "2026-12-21",
-      "notes": [
-        "Chaque article de la boutique a sa fiche détaillée ; les lignées montrent toutes leurs étapes",
-        "Correction : les achats de l'onglet Offres fonctionnent",
-        "Nouvelle fenêtre « Vous avez obtenu » : ouvre tes trésors un par un avec Ouvrir tout",
-        "Castles et Étoiles : nouvelles animations (chute, impacts, effondrement, rituel, supernova)",
-        "Recommencer à zéro devient un réglage protégé par le mot de passe du compte"
-      ]
-    },
-    {
-      "version": "13.7",
-      "versionCode": 82,
-      "date": "2026-12-21",
-      "notes": [
-        "Les boutons ne dépassent plus des cadres (boss, choix, paliers, Tour, clans)"
-      ]
-    },
-    {
-      "version": "13.6",
-      "versionCode": 81,
-      "date": "2026-12-21",
-      "notes": [
-        "Nouvelles cartes de paliers pour les événements Communauté, plus lisibles",
-        "La jauge s'ouvre directement sur la prochaine récompense à récupérer",
-        "Plus aucune récompense ne passe sous les boutons"
-      ]
-    },
-    {
-      "version": "13.5",
-      "versionCode": 80,
-      "date": "2026-12-21",
-      "notes": [
-        "Nouveaux événements Communauté : tous les joueurs remplissent une jauge commune",
-        "Plus la jauge monte, plus les récompenses sont folles, pour tout le monde !"
-      ]
-    },
-    {
-      "version": "13.4",
-      "versionCode": 79,
-      "date": "2026-12-21",
-      "notes": [
-        "Nouvel onglet Offres dans la Boutique : packs, offre du jour, lignées, sacs mystère et ventes flash",
-        "Les lignées : chaque achat débloque l'étape suivante",
-        "Un badge sur la Boutique quand de nouvelles offres arrivent"
-      ]
-    },
-    {
-      "version": "13.3",
-      "versionCode": 78,
-      "date": "2026-12-20",
-      "notes": [
-        "Les cadeaux et les événements peuvent maintenant offrir de vrais packs : plusieurs trésors, des cartes et des points de Pass",
-        "Les trésors offerts arrivent toujours, même quand tes 8 emplacements sont pleins"
-      ]
-    },
-    {
-      "version": "13.2",
-      "versionCode": 77,
-      "date": "2026-12-20",
-      "notes": [
-        "Les Coffres deviennent les Trésors !",
-        "Nouveau : les Castles, à frapper jusqu'à ce qu'ils tombent, leur rareté brille à travers les fissures",
-        "Nouveau : les Étoiles, à maintenir pendant qu'un rituel s'assemble : plus l'anneau se remplit lentement, plus elle est rare",
-        "Étoiles en classé, Castles tous les 10 étages de la Tour, et les deux dans la boutique",
-        "Les fenêtres et l'écran de bataille remplissent tout l'écran"
-      ]
-    },
-    {
-      "version": "13.1",
-      "versionCode": 76,
-      "date": "2026-12-20",
-      "notes": [
-        "Nouveau : la Tour infinie ! Monte étage après étage, un Gardien et un coffre tous les 5 étages",
-        "Séries de victoires en classé : jusqu'à +75 % d'or, avec la flamme au-dessus d'ATTAQUER",
-        "Essaie les thèmes et les toits sur ton île avant de les acheter",
-        "Rediffusions en plein écran, avec Arrêter, Pause et Vitesse ×2",
-        "Menu plus propre sur les téléphones à encoche"
-      ]
-    },
-    {
-      "version": "13.0",
-      "versionCode": 75,
-      "date": "2026-12-20",
-      "notes": [
-        "Poly Castle 13.0 : la plus grosse mise à jour !",
-        "Guerres de clans, 8 missiles, 7 sorts, 6 bâtiments et 3 héros de plus, et des combos",
-        "15 types d'événements, dont la roue de la fortune, la chasse au trésor et le ticket à gratter",
-        "Îles plus grandes : 42 × 42 cases au niveau maximum",
-        "Menu principal plus lisible, et un badge « Guerre » quand ton clan t'attend",
-        "Le bouton du héros se place à côté du lance-pierre"
-      ]
-    },
-    {
-      "version": "12.29",
-      "versionCode": 74,
-      "date": "2026-12-20",
-      "notes": [
-        "L'île s'agrandit davantage à chaque niveau du donjon : 42 × 42 cases au niveau maximum (contre 38 × 38)"
-      ]
-    },
-    {
-      "version": "12.28",
-      "versionCode": 73,
-      "date": "2026-12-20",
-      "notes": [
-        "8 nouveaux missiles : Pigeon voyageur, Araignée mécanique, Ancre de galion, Ver des sables, Bulle de savon, Méduse électrique, Citrouille hantée, Bouteille à la mer",
-        "7 nouveaux sorts : Marée haute, Pluie de grenouilles, Pétrification, Grand échange, Tempête de sable, Tremplin, Arrêt du temps",
-        "6 nouveaux bâtiments : Canon à eau, Tour de l'alchimiste, Moulin géant, Trampoline royal, Pigeonnier, Arène des héros",
-        "3 nouveaux héros : Pirate, Druide et Ninja",
-        "Combos : électrocution, gel éclaté et incendie propagé par le vent",
-        "7 nouveaux types d'événements : cadeau, série, boîte mystère, au choix, ticket à gratter, compte à rebours et chasse au trésor (+ happy hour)",
-        "Pigeonnier : envoie chaque jour de l'or à tes amis"
-      ]
-    },
-    {
-      "version": "12.27",
-      "versionCode": 72,
-      "date": "2026-12-20",
-      "notes": [
-        "Guerres de clans : 48 h, 2 attaques par membre, une carte de l'archipel et de grosses récompenses",
-        "Caméra libre en bataille : deux doigts pour tourner, zoomer et se déplacer sur l'île adverse",
-        "5 nouveaux types d'événements : bonus, offre, boss, roue de la fortune et code secret",
-        "Nouvelle fenêtre des événements avec un badge coloré pour chacun",
-        "Toutes les icônes de sorts et de pouvoirs redessinées",
-        "Nouveaux sons pour gagner et ouvrir un coffre",
-        "Éditeur réparé : les boutons répondent et le bâtiment déplacé flotte",
-        "Le grappin est retiré du jeu",
-        "Pièces et icônes bien centrées, bouton du héros qui ne cache plus le lance-pierre"
-      ]
-    },
-    {
-      "version": "12.26",
-      "versionCode": 71,
-      "date": "2026-12-20",
-      "notes": [
-        "6 nouvelles cartes Ultra : Colosse de pierre, Renaissance, Frappe orbitale, Supernova, Nuée et Singularité",
-        "Les aperçus des cartes montrent enfin l'effet de près (toupie, pluie de bombes, grappin…)",
-        "Le grappin vole droit et le bâtiment attrapé se balance au lieu de tourner",
-        "Le bélier roule couché sur ses roues",
-        "Nouvel effet d'ouverture des coffres : couvercle basculé et trésor qui déborde",
-        "Interface plus aérée et adaptée aux caméras frontales (Samsung A04s…)",
-        "Les notes de mise à jour ne sont plus dans la boîte de réception"
-      ]
-    },
-    {
-      "version": "12.25",
-      "versionCode": 70,
-      "date": "2026-12-20",
-      "notes": [
-        "Correction : les événements, les messages et les mises à jour sont lus directement sur GitHub"
-      ]
-    },
-    {
-      "version": "12.24",
-      "versionCode": 69,
-      "date": "2026-12-20",
-      "notes": [
-        "Correction : les boutons des paramètres et des fenêtres répondent de nouveau",
-        "Correction : les événements et les mises à jour s'affichent sur tous les téléphones",
-        "Poly Castle se joue en ligne : sans connexion, un écran demande de se reconnecter"
-      ]
-    },
-    {
-      "version": "12.23",
-      "versionCode": 68,
-      "date": "2026-12-20",
-      "notes": [
-        "Nouvel écran de chargement : mises à jour, événements, puis le jeu"
-      ]
-    },
-    {
-      "version": "12.22",
-      "versionCode": 67,
-      "date": "2026-12-20",
-      "notes": [
-        "Correction : toucher Paramètres dans le menu ne lance plus l'attaque",
-        "Les nouveaux événements apparaissent sans relancer le jeu"
-      ]
-    },
-    {
-      "version": "12.21",
-      "versionCode": 66,
-      "date": "2026-12-20",
-      "notes": [
-        "Cadeaux protégés : chaque cadeau ne se récupère qu'une fois par compte CapWorks, même sur un autre téléphone"
-      ]
-    },
-    {
-      "version": "12.20",
-      "versionCode": 65,
-      "date": "2026-12-20",
-      "notes": [
-        "Batailles rééquilibrées : dégâts ×2 au lieu de ×3, Division et Fragmentation moins fortes",
-        "Perforation traverse jusqu'à 3 bâtiments",
-        "6 nouveaux missiles : Bobine Tesla, Cadeau piégé, Tirelire, Cactus explosif, Montgolfière, Cristal",
-        "7 nouveaux sorts : Faille, Souffle du dragon, Stalactites, Miroir, Coulée de lave, Anti-gravité, Lucioles",
-        "7 nouveaux pouvoirs : Téléportation, Zigzag, Pluie acide, Toupie, Mitraille, Paratonnerre, Encre",
-        "Événements : calendrier et défis, sous le bouton Coffres"
-      ]
-    },
-    {
-      "version": "12.19",
-      "versionCode": 64,
-      "date": "2026-12-20",
-      "notes": [
-        "Nouveau menu en planche de bois, avec la boîte de réception",
-        "Fenêtre des paramètres toute neuve : sections, icônes, interrupteurs et curseurs"
-      ]
-    },
-    {
-      "version": "12.18",
-      "versionCode": 63,
-      "date": "2026-12-20",
-      "notes": [
-        "Nouveau menu : touche la roue pour Amis, Clan, Classement, Éditeur et Paramètres",
-        "Boîte de réception à gauche des amis",
-        "Barre du haut sans superposition sur les écrans étroits"
-      ]
-    },
-    {
-      "version": "12.17",
-      "versionCode": 62,
-      "date": "2026-12-20",
-      "notes": [
-        "Boîte de réception : cadeaux, messages et nouveautés",
-        "Cadeau de bienvenue pour les comptes CapWorks",
-        "Éditeur de village avec 3 plans",
-        "Décors complets autour de l'île selon le thème",
-        "Fenêtre de mise à jour : « Quitter le jeu » si elle est obligatoire"
-      ]
-    },
-    {
-      "version": "12.16",
-      "versionCode": 61,
-      "date": "2026-12-20",
-      "notes": [
-        "Plus de brouillard dans la zone de test"
-      ]
-    },
-    {
-      "version": "12.15",
-      "versionCode": 60,
-      "date": "2026-12-20",
-      "notes": [
-        "Nouveaux missiles : Grappin, Comète et d'autres",
-        "Nouveaux sorts : Rembobinage, Brume et d'autres",
-        "Nouveaux pouvoirs de missile",
-        "Nouvel écran de recherche en ligne",
-        "Le cercle de visée ne tombe plus dans l'eau par erreur",
-        "On peut viser un peu dans l'eau autour de l'île ennemie",
-        "Le jeu prévient quand une mise à jour est disponible"
-      ]
-    },
-    {
-      "version": "12.14",
-      "versionCode": 59,
-      "date": "2026-12-20",
-      "notes": [
-        "Murets et tour leurre retirés (or remboursé)",
-        "Javelot, Foreuse et Spectre retravaillés",
-        "Recherche en ligne plus patiente (30 s)",
-        "Pouvoirs plus faciles à toucher",
-        "Nouveau son et logo plus petit au démarrage"
-      ]
-    },
-    {
-      "version": "12.13",
-      "versionCode": 58,
-      "date": "2026-12-20",
-      "notes": [
-        "Dégâts ×3 : parties beaucoup plus courtes",
-        "Choix de la musique du village dans les réglages",
-        "Écran de recherche de sort sans superposition"
-      ]
-    },
-    {
-      "version": "12.12",
-      "versionCode": 57,
-      "date": "2026-12-19",
-      "notes": [
-        "Musiques en boucle qui reprennent où elles en étaient",
-        "Reflets des cartes plus doux",
-        "Fenêtres sans superposition"
-      ]
-    }
-  ],
-  "minVersion": "14.8"
+ "app": "polycastle",
+ "name": "Poly Castle",
+ "version": "14.11",
+ "versionCode": 96,
+ "minVersionCode": 96,
+ "url": "https://capworks.pages.dev/capplays/f/poly-castle",
+ "date": "2026-12-21",
+ "updates": [
+  {
+   "version": "14.11",
+   "versionCode": 96,
+   "date": "2026-12-21",
+   "notes": [
+    "Les offres de la boutique peuvent être rangées en catégories (Messages, Packs…) : des onglets apparaissent en haut des Offres",
+    "Les offres de messages montrent maintenant le message dans une bulle",
+    "Fenêtre du profil plus aérée",
+    "Plus d'espace dans le deck de pouvoirs, les quêtes du jour, la liste du village et les événements communautaires"
+   ]
+  },
+  {
+   "version": "14.10",
+   "versionCode": 95,
+   "date": "2026-12-21",
+   "notes": [
+    "Nouvelle jauge de tir en demi-cercle : une aiguille va et vient, rapide dans le vert, lente dans le rouge. Lâche dans le vert pour un tir parfait !",
+    "Touche ton profil dans le menu : change ton pseudo et choisis tes 6 messages de bataille",
+    "Nouveau panneau de messages en combat : des bulles animées, et les messages trop longs se réduisent pour toujours tenir",
+    "10 nouveaux missiles : Cactus, Bonhomme de neige, Noix de coco, Canard, Gâteau explosif, Dynamite, Arc-en-ciel, Scie circulaire, Mini-planète et Dé de la chance",
+    "15 nouveaux sorts : Grêle, Astéroïde, Feu de forêt, Rayon plasma, Nuage toxique, Tapis de bombes, Afflux de puissance, Rayon céleste, Grille laser, Nova de givre, Éboulement, Chauves-souris, Requins, Brasier et Champ de mines",
+    "5 nouveaux pouvoirs (Volée de flèches, Météore, Séisme, Venin, Tornade) et 5 nouveaux contre-pouvoirs (Bulle, Paratonnerre, Blindage, Riposte, Sables mouvants)",
+    "Le bouton Vue tir ne touche plus le bouton FEU"
+   ]
+  },
+  {
+   "version": "14.9",
+   "versionCode": 94,
+   "date": "2026-12-21",
+   "notes": [
+    "Combat plus lisible : la jauge et le deck tiennent dans une petite pastille (touche-la pour les détails), bouton Recentrer en icône",
+    "Le menu du deck est refait, avec un onglet Contre-pouvoir, et accessible depuis les Paramètres",
+    "9 nouveaux contre-pouvoirs : Englué, Rapetissement, Givre, Éclatement, Averse, Soins d'urgence, Leurre, Aimant inverse et Portail",
+    "Touche ton donjon puis Village : tous tes bâtiments utiles en liste, un toucher pour aller les voir. Les « niveau requis » mènent au bon bâtiment",
+    "La machine à brouillard fait un vrai brouillard épais : on ne voit plus rien à travers"
+   ]
+  },
+  {
+   "version": "14.8",
+   "versionCode": 93,
+   "date": "2026-12-21",
+   "notes": [
+    "SURCHARGE : jauge pleine, combine tes 2 pouvoirs les plus forts en un seul tir !",
+    "Contre-pouvoirs : Bouclier éclair, Bourrasque ou Tir de barrage, à déclencher pendant le tir adverse (5e emplacement du deck)",
+    "Tournois entre amis à 4 ou 8 joueurs, avec tableau et coupe pour le champion",
+    "Défi de la semaine du clan : détruisez ensemble des bâtiments pour un coffre légendaire chacun",
+    "Chasse aux trésors en 3D : coffres cachés dans ton village, parfois enterrés sous une petite bosse à creuser, qui arrivent de 7 h à 18 h",
+    "Traces de tir personnalisées (Boutique > Thèmes) et décorations animées : Grande roue, Feux d'artifice, Manège",
+    "Enregistre tes plus belles parties dans « Mes rediffusions »",
+    "Nouveaux événements Quiz et Pinata, cadeaux surprises ou à heure fixe, codes du jour et trésors aléatoires"
+   ]
+  },
+  {
+   "version": "14.7",
+   "versionCode": 92,
+   "date": "2026-12-21",
+   "notes": [
+    "Offre des cadeaux à tes amis ! Un trésor ou une offre de la boutique, dans l'emballage de ton choix : ton ami le découvre dans son village et l'ouvre",
+    "Le deck de pouvoirs passe à une jauge de puissance : chaque tir la remplit (+2 avec les missiles communs), chaque pouvoir en coûte. Les pouvoirs sont bien plus spectaculaires",
+    "Achète des messages de bataille dans la boutique pour les envoyer à ton adversaire",
+    "Ouvertures de trésors plus animées : fontaine de pièces, suspense de rareté, cartes qui arrivent une à une",
+    "Équilibrage : Séisme, Blizzard, Éclipse, Ragnarök, Foudre, Division et Bouteille à la mer moins forts ; Colosse, Souffle du dragon et Frappe orbitale plus forts ; la Pluie acide ronge vraiment",
+    "Les compteurs de pièces et de gemmes passent par-dessus les fenêtres pendant les gains, et la musique légendaire continue jusqu'à ce que tu touches l'écran",
+    "Après l'achat d'un thème, retour à la boutique. Le deck et les boutons Tourner ne cachent plus les messages"
+   ]
+  },
+  {
+   "version": "14.6",
+   "versionCode": 91,
+   "date": "2026-12-21",
+   "notes": [
+    "Nouveau : le deck de pouvoirs ! Choisis jusqu'à 4 pouvoirs avant la bataille (Attaquer, puis Modifier) : ils marchent avec tous les missiles et se rechargent quelques tours après usage, plus longtemps pour les plus puissants",
+    "Le Planeur freine et plane doucement vers ta cible : fini les tirs à la mer. L'Aimant vise le bâtiment le plus proche de ta cible et le Rebond reste sur l'île",
+    "La Bouteille à la mer lève une vraie vague géante qui déferle sur la côte, et la Marée haute envoie 4 vagues. Plusieurs missiles spéciaux frappent plus fort",
+    "Mes trésors : bouton Ouvrir tout, et plus aucune limite de coffres",
+    "Classé : tu affrontes toujours un adversaire dont le donjon a le même niveau que le tien",
+    "Recommencer à zéro efface vraiment tout et le réglage est de nouveau accessible",
+    "Correction : les carrés de lumière autour des étoiles et des coffres sur certains téléphones"
+   ]
+  },
+  {
+   "version": "14.5",
+   "versionCode": 90,
+   "date": "2026-12-21",
+   "notes": [
+    "La machine à brouillard entoure désormais ses voisins d'une épaisse fumée (une seule par île) : passe ton viseur dessus pour la dissiper",
+    "Le tutoriel peut se replier dans un petit cercle sur le bord de l'écran, et se rouvrir d'un geste",
+    "Correction : le sol des îles n'est plus hachuré sur certains téléphones"
+   ]
+  },
+  {
+   "version": "14.4",
+   "versionCode": 89,
+   "date": "2026-12-21",
+   "notes": [
+    "Les boutons Tourner sont maintenant l'un au-dessus de l'autre, sur le bord droit"
+   ]
+  },
+  {
+   "version": "14.3",
+   "versionCode": 88,
+   "date": "2026-12-21",
+   "notes": [
+    "Caméra plus simple sur l'île adverse : boutons Tourner et Recentrer, mouvements fluides",
+    "À deux doigts, un seul geste à la fois (tourner, zoomer ou glisser)",
+    "Nouvelle vitrine des thèmes : chaque thème est une petite île animée"
+   ]
+  },
+  {
+   "version": "14.2",
+   "versionCode": 87,
+   "date": "2026-12-21",
+   "notes": [
+    "Nouvel historique des récompenses : batailles, trésors, achats et cadeaux, jour par jour",
+    "Accessible depuis la Boîte de réception, les Trésors et les Paramètres"
+   ]
+  },
+  {
+   "version": "14.1",
+   "versionCode": 86,
+   "date": "2026-12-21",
+   "notes": [
+    "Nouveaux sons enregistrés : marteau, pièces, gemmes, cartes, achats, fanfares épique et légendaire",
+    "Les rayons de lumière des coffres, Castles et Étoiles remplissent tout l'écran",
+    "Correction : le bouton du héros répond à un simple appui",
+    "Les fissures restent dans les murs du Castle"
+   ]
+  },
+  {
+   "version": "14.0",
+   "versionCode": 85,
+   "date": "2026-12-21",
+   "notes": [
+    "Clans entièrement personnalisables : blason (forme, symbole, couleurs, motif), couleur, devise, entrée et trophées minimum",
+    "Rôles de clan : chef, adjoints et anciens",
+    "Castles : de 3 à 18 coups, plus il résiste plus il est rare",
+    "Bouton Passer et Tout passer, avec le bilan de tes gains",
+    "Les pièces, gemmes, trésors et cartes s'envolent jusqu'à leur compteur",
+    "Nouveau bandeau Acheté dans les Offres"
+   ]
+  },
+  {
+   "version": "13.9",
+   "versionCode": 84,
+   "date": "2026-12-21",
+   "notes": [
+    "Bouton Actualiser dans les Événements, la Boîte de réception et les Offres"
+   ]
+  },
+  {
+   "version": "13.8",
+   "versionCode": 83,
+   "date": "2026-12-21",
+   "notes": [
+    "Chaque article de la boutique a sa fiche détaillée ; les lignées montrent toutes leurs étapes",
+    "Correction : les achats de l'onglet Offres fonctionnent",
+    "Nouvelle fenêtre « Vous avez obtenu » : ouvre tes trésors un par un avec Ouvrir tout",
+    "Castles et Étoiles : nouvelles animations (chute, impacts, effondrement, rituel, supernova)",
+    "Recommencer à zéro devient un réglage protégé par le mot de passe du compte"
+   ]
+  },
+  {
+   "version": "13.7",
+   "versionCode": 82,
+   "date": "2026-12-21",
+   "notes": [
+    "Les boutons ne dépassent plus des cadres (boss, choix, paliers, Tour, clans)"
+   ]
+  },
+  {
+   "version": "13.6",
+   "versionCode": 81,
+   "date": "2026-12-21",
+   "notes": [
+    "Nouvelles cartes de paliers pour les événements Communauté, plus lisibles",
+    "La jauge s'ouvre directement sur la prochaine récompense à récupérer",
+    "Plus aucune récompense ne passe sous les boutons"
+   ]
+  },
+  {
+   "version": "13.5",
+   "versionCode": 80,
+   "date": "2026-12-21",
+   "notes": [
+    "Nouveaux événements Communauté : tous les joueurs remplissent une jauge commune",
+    "Plus la jauge monte, plus les récompenses sont folles, pour tout le monde !"
+   ]
+  },
+  {
+   "version": "13.4",
+   "versionCode": 79,
+   "date": "2026-12-21",
+   "notes": [
+    "Nouvel onglet Offres dans la Boutique : packs, offre du jour, lignées, sacs mystère et ventes flash",
+    "Les lignées : chaque achat débloque l'étape suivante",
+    "Un badge sur la Boutique quand de nouvelles offres arrivent"
+   ]
+  },
+  {
+   "version": "13.3",
+   "versionCode": 78,
+   "date": "2026-12-20",
+   "notes": [
+    "Les cadeaux et les événements peuvent maintenant offrir de vrais packs : plusieurs trésors, des cartes et des points de Pass",
+    "Les trésors offerts arrivent toujours, même quand tes 8 emplacements sont pleins"
+   ]
+  },
+  {
+   "version": "13.2",
+   "versionCode": 77,
+   "date": "2026-12-20",
+   "notes": [
+    "Les Coffres deviennent les Trésors !",
+    "Nouveau : les Castles, à frapper jusqu'à ce qu'ils tombent, leur rareté brille à travers les fissures",
+    "Nouveau : les Étoiles, à maintenir pendant qu'un rituel s'assemble : plus l'anneau se remplit lentement, plus elle est rare",
+    "Étoiles en classé, Castles tous les 10 étages de la Tour, et les deux dans la boutique",
+    "Les fenêtres et l'écran de bataille remplissent tout l'écran"
+   ]
+  },
+  {
+   "version": "13.1",
+   "versionCode": 76,
+   "date": "2026-12-20",
+   "notes": [
+    "Nouveau : la Tour infinie ! Monte étage après étage, un Gardien et un coffre tous les 5 étages",
+    "Séries de victoires en classé : jusqu'à +75 % d'or, avec la flamme au-dessus d'ATTAQUER",
+    "Essaie les thèmes et les toits sur ton île avant de les acheter",
+    "Rediffusions en plein écran, avec Arrêter, Pause et Vitesse ×2",
+    "Menu plus propre sur les téléphones à encoche"
+   ]
+  },
+  {
+   "version": "13.0",
+   "versionCode": 75,
+   "date": "2026-12-20",
+   "notes": [
+    "Poly Castle 13.0 : la plus grosse mise à jour !",
+    "Guerres de clans, 8 missiles, 7 sorts, 6 bâtiments et 3 héros de plus, et des combos",
+    "15 types d'événements, dont la roue de la fortune, la chasse au trésor et le ticket à gratter",
+    "Îles plus grandes : 42 × 42 cases au niveau maximum",
+    "Menu principal plus lisible, et un badge « Guerre » quand ton clan t'attend",
+    "Le bouton du héros se place à côté du lance-pierre"
+   ]
+  },
+  {
+   "version": "12.29",
+   "versionCode": 74,
+   "date": "2026-12-20",
+   "notes": [
+    "L'île s'agrandit davantage à chaque niveau du donjon : 42 × 42 cases au niveau maximum (contre 38 × 38)"
+   ]
+  },
+  {
+   "version": "12.28",
+   "versionCode": 73,
+   "date": "2026-12-20",
+   "notes": [
+    "8 nouveaux missiles : Pigeon voyageur, Araignée mécanique, Ancre de galion, Ver des sables, Bulle de savon, Méduse électrique, Citrouille hantée, Bouteille à la mer",
+    "7 nouveaux sorts : Marée haute, Pluie de grenouilles, Pétrification, Grand échange, Tempête de sable, Tremplin, Arrêt du temps",
+    "6 nouveaux bâtiments : Canon à eau, Tour de l'alchimiste, Moulin géant, Trampoline royal, Pigeonnier, Arène des héros",
+    "3 nouveaux héros : Pirate, Druide et Ninja",
+    "Combos : électrocution, gel éclaté et incendie propagé par le vent",
+    "7 nouveaux types d'événements : cadeau, série, boîte mystère, au choix, ticket à gratter, compte à rebours et chasse au trésor (+ happy hour)",
+    "Pigeonnier : envoie chaque jour de l'or à tes amis"
+   ]
+  },
+  {
+   "version": "12.27",
+   "versionCode": 72,
+   "date": "2026-12-20",
+   "notes": [
+    "Guerres de clans : 48 h, 2 attaques par membre, une carte de l'archipel et de grosses récompenses",
+    "Caméra libre en bataille : deux doigts pour tourner, zoomer et se déplacer sur l'île adverse",
+    "5 nouveaux types d'événements : bonus, offre, boss, roue de la fortune et code secret",
+    "Nouvelle fenêtre des événements avec un badge coloré pour chacun",
+    "Toutes les icônes de sorts et de pouvoirs redessinées",
+    "Nouveaux sons pour gagner et ouvrir un coffre",
+    "Éditeur réparé : les boutons répondent et le bâtiment déplacé flotte",
+    "Le grappin est retiré du jeu",
+    "Pièces et icônes bien centrées, bouton du héros qui ne cache plus le lance-pierre"
+   ]
+  },
+  {
+   "version": "12.26",
+   "versionCode": 71,
+   "date": "2026-12-20",
+   "notes": [
+    "6 nouvelles cartes Ultra : Colosse de pierre, Renaissance, Frappe orbitale, Supernova, Nuée et Singularité",
+    "Les aperçus des cartes montrent enfin l'effet de près (toupie, pluie de bombes, grappin…)",
+    "Le grappin vole droit et le bâtiment attrapé se balance au lieu de tourner",
+    "Le bélier roule couché sur ses roues",
+    "Nouvel effet d'ouverture des coffres : couvercle basculé et trésor qui déborde",
+    "Interface plus aérée et adaptée aux caméras frontales (Samsung A04s…)",
+    "Les notes de mise à jour ne sont plus dans la boîte de réception"
+   ]
+  },
+  {
+   "version": "12.25",
+   "versionCode": 70,
+   "date": "2026-12-20",
+   "notes": [
+    "Correction : les événements, les messages et les mises à jour sont lus directement sur GitHub"
+   ]
+  },
+  {
+   "version": "12.24",
+   "versionCode": 69,
+   "date": "2026-12-20",
+   "notes": [
+    "Correction : les boutons des paramètres et des fenêtres répondent de nouveau",
+    "Correction : les événements et les mises à jour s'affichent sur tous les téléphones",
+    "Poly Castle se joue en ligne : sans connexion, un écran demande de se reconnecter"
+   ]
+  },
+  {
+   "version": "12.23",
+   "versionCode": 68,
+   "date": "2026-12-20",
+   "notes": [
+    "Nouvel écran de chargement : mises à jour, événements, puis le jeu"
+   ]
+  },
+  {
+   "version": "12.22",
+   "versionCode": 67,
+   "date": "2026-12-20",
+   "notes": [
+    "Correction : toucher Paramètres dans le menu ne lance plus l'attaque",
+    "Les nouveaux événements apparaissent sans relancer le jeu"
+   ]
+  },
+  {
+   "version": "12.21",
+   "versionCode": 66,
+   "date": "2026-12-20",
+   "notes": [
+    "Cadeaux protégés : chaque cadeau ne se récupère qu'une fois par compte CapWorks, même sur un autre téléphone"
+   ]
+  },
+  {
+   "version": "12.20",
+   "versionCode": 65,
+   "date": "2026-12-20",
+   "notes": [
+    "Batailles rééquilibrées : dégâts ×2 au lieu de ×3, Division et Fragmentation moins fortes",
+    "Perforation traverse jusqu'à 3 bâtiments",
+    "6 nouveaux missiles : Bobine Tesla, Cadeau piégé, Tirelire, Cactus explosif, Montgolfière, Cristal",
+    "7 nouveaux sorts : Faille, Souffle du dragon, Stalactites, Miroir, Coulée de lave, Anti-gravité, Lucioles",
+    "7 nouveaux pouvoirs : Téléportation, Zigzag, Pluie acide, Toupie, Mitraille, Paratonnerre, Encre",
+    "Événements : calendrier et défis, sous le bouton Coffres"
+   ]
+  },
+  {
+   "version": "12.19",
+   "versionCode": 64,
+   "date": "2026-12-20",
+   "notes": [
+    "Nouveau menu en planche de bois, avec la boîte de réception",
+    "Fenêtre des paramètres toute neuve : sections, icônes, interrupteurs et curseurs"
+   ]
+  },
+  {
+   "version": "12.18",
+   "versionCode": 63,
+   "date": "2026-12-20",
+   "notes": [
+    "Nouveau menu : touche la roue pour Amis, Clan, Classement, Éditeur et Paramètres",
+    "Boîte de réception à gauche des amis",
+    "Barre du haut sans superposition sur les écrans étroits"
+   ]
+  },
+  {
+   "version": "12.17",
+   "versionCode": 62,
+   "date": "2026-12-20",
+   "notes": [
+    "Boîte de réception : cadeaux, messages et nouveautés",
+    "Cadeau de bienvenue pour les comptes CapWorks",
+    "Éditeur de village avec 3 plans",
+    "Décors complets autour de l'île selon le thème",
+    "Fenêtre de mise à jour : « Quitter le jeu » si elle est obligatoire"
+   ]
+  },
+  {
+   "version": "12.16",
+   "versionCode": 61,
+   "date": "2026-12-20",
+   "notes": [
+    "Plus de brouillard dans la zone de test"
+   ]
+  },
+  {
+   "version": "12.15",
+   "versionCode": 60,
+   "date": "2026-12-20",
+   "notes": [
+    "Nouveaux missiles : Grappin, Comète et d'autres",
+    "Nouveaux sorts : Rembobinage, Brume et d'autres",
+    "Nouveaux pouvoirs de missile",
+    "Nouvel écran de recherche en ligne",
+    "Le cercle de visée ne tombe plus dans l'eau par erreur",
+    "On peut viser un peu dans l'eau autour de l'île ennemie",
+    "Le jeu prévient quand une mise à jour est disponible"
+   ]
+  },
+  {
+   "version": "12.14",
+   "versionCode": 59,
+   "date": "2026-12-20",
+   "notes": [
+    "Murets et tour leurre retirés (or remboursé)",
+    "Javelot, Foreuse et Spectre retravaillés",
+    "Recherche en ligne plus patiente (30 s)",
+    "Pouvoirs plus faciles à toucher",
+    "Nouveau son et logo plus petit au démarrage"
+   ]
+  },
+  {
+   "version": "12.13",
+   "versionCode": 58,
+   "date": "2026-12-20",
+   "notes": [
+    "Dégâts ×3 : parties beaucoup plus courtes",
+    "Choix de la musique du village dans les réglages",
+    "Écran de recherche de sort sans superposition"
+   ]
+  },
+  {
+   "version": "12.12",
+   "versionCode": 57,
+   "date": "2026-12-19",
+   "notes": [
+    "Musiques en boucle qui reprennent où elles en étaient",
+    "Reflets des cartes plus doux",
+    "Fenêtres sans superposition"
+   ]
+  }
+ ],
+ "minVersion": "14.11"
 }
