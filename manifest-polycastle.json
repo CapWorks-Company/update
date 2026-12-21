@@ -1,12 +1,32 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "13.7",
-  "versionCode": 82,
-  "minVersionCode": "13.7",
+  "version": "13.9",
+  "versionCode": 84,
+  "minVersionCode": 0,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-21",
   "updates": [
+    {
+      "version": "13.9",
+      "versionCode": 84,
+      "date": "2026-12-21",
+      "notes": [
+        "Bouton Actualiser dans les Événements, la Boîte de réception et les Offres"
+      ]
+    },
+    {
+      "version": "13.8",
+      "versionCode": 83,
+      "date": "2026-12-21",
+      "notes": [
+        "Chaque article de la boutique a sa fiche détaillée ; les lignées montrent toutes leurs étapes",
+        "Correction : les achats de l'onglet Offres fonctionnent",
+        "Nouvelle fenêtre « Vous avez obtenu » : ouvre tes trésors un par un avec Ouvrir tout",
+        "Castles et Étoiles : nouvelles animations (chute, impacts, effondrement, rituel, supernova)",
+        "Recommencer à zéro devient un réglage protégé par le mot de passe du compte"
+      ]
+    },
     {
       "version": "13.7",
       "versionCode": 82,
