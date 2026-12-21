@@ -10,7 +10,12 @@
       "account": false,
       "reward": {
         "gems": 150,
-        "chest": "gold"
+        "chests": [
+          {
+            "type": "gold",
+            "n": 1
+          }
+        ]
       }
     },
     {
@@ -44,7 +49,12 @@
         },
         {
           "reward": {
-            "chest": "silver"
+            "chests": [
+              {
+                "type": "silver",
+                "n": 1
+              }
+            ]
           }
         },
         {
@@ -59,7 +69,12 @@
         },
         {
           "reward": {
-            "chest": "silver"
+            "chests": [
+              {
+                "type": "silver",
+                "n": 1
+              }
+            ]
           }
         },
         {
@@ -74,7 +89,12 @@
         },
         {
           "reward": {
-            "chest": "gold"
+            "chests": [
+              {
+                "type": "gold",
+                "n": 1
+              }
+            ]
           }
         },
         {
@@ -89,20 +109,25 @@
         },
         {
           "reward": {
-            "chest": "legend",
-            "gems": 100
+            "gems": 100,
+            "chests": [
+              {
+                "type": "legend",
+                "n": 1
+              }
+            ]
           }
         }
       ]
     },
     {
-      "id": "defis_hiver",
+      "id": "defis2026_1",
       "kind": "challenge",
       "title": "Défis d'hiver",
       "subtitle": "Relève les défis pour gagner des récompenses",
       "color": "#3a8ad8",
       "from": "2026-12-20",
-      "to": "2027-01-10",
+      "to": "2026-12-31",
       "tasks": [
         {
           "id": "w3",
@@ -119,7 +144,12 @@
           "stat": "stars",
           "goal": 12,
           "reward": {
-            "chest": "gold"
+            "chests": [
+              {
+                "type": "gold",
+                "n": 1
+              }
+            ]
           }
         },
         {
@@ -137,10 +167,107 @@
           "stat": "upgrade",
           "goal": 3,
           "reward": {
-            "chest": "magic"
+            "chests": [
+              {
+                "type": "magic",
+                "n": 1
+              }
+            ]
           }
         }
       ]
+    },
+    {
+      "id": "hunt2026_1",
+      "kind": "hunt",
+      "title": "Chasse au trésor",
+      "subtitle": "Trouve les récompenses sur ton île !",
+      "icon": "map",
+      "color": "#3ab87a",
+      "from": "2026-12-21",
+      "to": "2026-12-31",
+      "hunt": {
+        "count": 5,
+        "gems": 30,
+        "gold": 2000,
+        "chests": [
+          {
+            "type": "star",
+            "n": 5
+          },
+          {
+            "type": "castle",
+            "n": 1
+          },
+          {
+            "type": "gold",
+            "n": 1
+          }
+        ]
+      },
+      "text": "Des cadeaux sont cachés dans ton village !"
     }
-  ]
+  ],
+  "shop": {
+    "items": [
+      {
+        "id": "chain2026_1",
+        "type": "chain",
+        "from": "2026-12-21",
+        "steps": [
+          {
+            "cur": "free",
+            "reward": {
+              "gems": 20
+            }
+          },
+          {
+            "cur": "gems",
+            "price": 100,
+            "reward": {
+              "chests": [
+                {
+                  "type": "star",
+                  "n": 1
+                }
+              ]
+            }
+          },
+          {
+            "cur": "gems",
+            "price": 300,
+            "reward": {
+              "chests": [
+                {
+                  "type": "castle",
+                  "n": 1,
+                  "rar": 2
+                }
+              ]
+            }
+          },
+          {
+            "cur": "free",
+            "reward": {
+              "chests": [
+                {
+                  "type": "star",
+                  "rar": "4",
+                  "n": 1
+                },
+                {
+                  "type": "star",
+                  "n": 4
+                }
+              ]
+            }
+          }
+        ],
+        "name": "Route de la gloire",
+        "desc": "Récupère chaque récompense de la route de la gloire !",
+        "badge": "NOUVEAU",
+        "color": "#00ffff"
+      }
+    ]
+  }
 }
