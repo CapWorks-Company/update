@@ -311,6 +311,63 @@
         "badge": "NOUVEAU",
         "color": "#e69100",
         "to": "2026-12-31"
+      },
+      {
+        "id": "msg_261221_2",
+        "type": "msg",
+        "from": "2026-12-21",
+        "cur": "gems",
+        "reward": {
+          "gems": 0,
+          "chests": [
+            {
+              "type": "star",
+              "n": 2
+            }
+          ]
+        },
+        "name": "Alors ?",
+        "desc": "Alors ?",
+        "text": "Alors ?",
+        "price": 20
+      },
+      {
+        "id": "msg_261221_3",
+        "type": "msg",
+        "from": "2026-12-21",
+        "cur": "gems",
+        "price": 20,
+        "reward": {
+          "gems": 0,
+          "chests": [
+            {
+              "type": "star",
+              "n": 2
+            }
+          ]
+        },
+        "name": "Grrr...",
+        "desc": "Grrr...",
+        "text": "Grr..."
+      },
+      {
+        "id": "msg_261221_4",
+        "type": "msg",
+        "from": "2026-12-21",
+        "cur": "gems",
+        "price": 20,
+        "reward": {
+          "gems": 0,
+          "chests": [
+            {
+              "type": "star",
+              "n": 2
+            }
+          ]
+        },
+        "name": "Incroyable !",
+        "desc": "Incroyable !",
+        "text": "Incroyable !"
       }
     ]
   },
