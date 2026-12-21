@@ -1,0 +1,13 @@
+{
+  "app": "CapPlays",
+  "versionCode": 8,
+  "versionName": "1.6",
+  "date": "2026-12-21",
+  "apk": "https://capworks.pages.dev/capplays/CapPlays.apk",
+  "min": 0,
+  "notes": [
+    "CapPlays se met à jour toute seule, sans repasser par le site",
+    "Les boutons changent tout de suite après une installation ou une désinstallation",
+    "Machine à sous, succès, série de jours et plein d'animations"
+  ]
+}
