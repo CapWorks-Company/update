@@ -305,6 +305,13 @@
           }
         ]
       }
+    },
+    {
+      "reward": {
+        "pass": 100000
+      },
+      "h": "1qifkii",
+      "note": "Pass complet"
     }
   ]
 }
