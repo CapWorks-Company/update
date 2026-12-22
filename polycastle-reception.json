@@ -1,0 +1,229 @@
+{
+  "messages": [
+    {
+      "id": "noel2026",
+      "kind": "gift",
+      "title": "Joyeux Noël, Seigneur !",
+      "text": "Toute l'équipe CapWorks te souhaite de joyeuses fêtes. Voici un petit cadeau sous le sapin !",
+      "from": "2026-12-20",
+      "to": "2027-01-06",
+      "account": false,
+      "reward": {
+        "gems": 150,
+        "chests": [
+          {
+            "type": "gold",
+            "n": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "cadeau_261221_3",
+      "kind": "gift",
+      "title": "Version 14.8 !",
+      "text": "Pleins de nouveautés !\nProfite des nouvelles récompenses si jointes :",
+      "from": "2026-12-21",
+      "account": true,
+      "reward": {
+        "chests": [
+          {
+            "type": "star",
+            "n": 3
+          },
+          {
+            "type": "castle",
+            "n": 3
+          },
+          {
+            "type": "gold",
+            "n": 1
+          }
+        ],
+        "pass": 50
+      }
+    }
+  ],
+  "events": [
+    {
+      "id": "avent2026",
+      "kind": "calendar",
+      "title": "Calendrier de Noël",
+      "subtitle": "Un cadeau chaque jour jusqu'au 31 décembre !",
+      "icon": "gift",
+      "color": "#c83a3a",
+      "from": "2026-12-20",
+      "to": "2026-12-31",
+      "days": [
+        {
+          "reward": {
+            "gems": 20
+          }
+        },
+        {
+          "reward": {
+            "gold": 10000
+          }
+        },
+        {
+          "reward": {
+            "chests": [
+              {
+                "type": "silver",
+                "n": 1
+              }
+            ]
+          }
+        },
+        {
+          "reward": {
+            "gems": 20
+          }
+        },
+        {
+          "reward": {
+            "gold": 25000
+          }
+        },
+        {
+          "reward": {
+            "chests": [
+              {
+                "type": "silver",
+                "n": 1
+              }
+            ]
+          }
+        },
+        {
+          "reward": {
+            "gems": 20
+          }
+        },
+        {
+          "reward": {
+            "gold": 40000
+          }
+        },
+        {
+          "reward": {
+            "chests": [
+              {
+                "type": "gold",
+                "n": 1
+              }
+            ]
+          }
+        },
+        {
+          "reward": {
+            "gems": 20
+          }
+        },
+        {
+          "reward": {
+            "gold": 55000
+          }
+        },
+        {
+          "reward": {
+            "gems": 100,
+            "chests": [
+              {
+                "type": "legend",
+                "n": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "defis2026_1",
+      "kind": "challenge",
+      "title": "Défis d'hiver",
+      "subtitle": "Relève les défis pour gagner des récompenses",
+      "color": "#3a8ad8",
+      "from": "2026-12-20",
+      "to": "2026-12-31",
+      "tasks": [
+        {
+          "id": "w3",
+          "text": "Gagne 3 batailles",
+          "stat": "win",
+          "goal": 3,
+          "reward": {
+            "gems": 30
+          }
+        },
+        {
+          "id": "s12",
+          "text": "Gagne 12 étoiles",
+          "stat": "stars",
+          "goal": 12,
+          "reward": {
+            "chests": [
+              {
+                "type": "gold",
+                "n": 1
+              }
+            ]
+          }
+        },
+        {
+          "id": "k40",
+          "text": "Détruis 40 bâtiments ennemis",
+          "stat": "kill",
+          "goal": 40,
+          "reward": {
+            "gold": 50000
+          }
+        },
+        {
+          "id": "u3",
+          "text": "Améliore 3 bâtiments",
+          "stat": "upgrade",
+          "goal": 3,
+          "reward": {
+            "chests": [
+              {
+                "type": "magic",
+                "n": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "hunt2026_1",
+      "kind": "hunt",
+      "title": "Chasse au trésor",
+      "subtitle": "Trouve les récompenses sur ton île !",
+      "icon": "map",
+      "color": "#3ab87a",
+      "from": "2026-12-21",
+      "to": "2026-12-31",
+      "hunt": {
+        "count": 5,
+        "gems": 30,
+        "gold": 2000,
+        "chests": [
+          {
+            "type": "star",
+            "n": 5
+          },
+          {
+            "type": "castle",
+            "n": 1
+          },
+          {
+            "type": "gold",
+            "n": 1
+          }
+        ]
+      },
+      "text": "Des cadeaux sont cachés dans ton village !"
+    }
+  ]
+}
