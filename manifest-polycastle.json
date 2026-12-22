@@ -1,12 +1,59 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.18",
- "versionCode": 103,
- "minVersionCode": 103,
+ "version": "14.23",
+ "versionCode": 108,
+ "minVersionCode": 108,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.23",
+   "versionCode": 108,
+   "date": "2026-12-22",
+   "notes": [
+    "Globe : continents bien plats, plus de couches blanches, et les petits modèles 3D n'ont plus de fines rayures",
+    "Plus il y a de puissance dans le Globe, plus il tourne vite : chaque joueur, chaque seconde maintenue et le sorcier l'accélèrent",
+    "Ouvrir un Globe est encore plus fou : énergie aspirée, compte à rebours, battements, explosion géante… et parfois une SURPRISE : il monte d'une rareté !",
+    "L'Escadrille a maintenant de vrais petits avions"
+   ]
+  },
+  {
+   "version": "14.22",
+   "versionCode": 107,
+   "date": "2026-12-22",
+   "notes": [
+    "Le Globe est maintenant une vraie planète en 3D, toute ronde (océans, continents, banquise et nuages), dans les Trésors, à l'ouverture et dans le Méga Globe"
+   ]
+  },
+  {
+   "version": "14.21",
+   "versionCode": 106,
+   "date": "2026-12-22",
+   "notes": [
+    "Nouveau trésor très rare : le Globe ! Il s'ouvre à plusieurs (1 joueur pour un commun, jusqu'à 5 pour un mythique). Invite tes amis ou ton clan, chacun le maintient et chacun reçoit sa récompense",
+    "Il manque quelqu'un ? Engage un sorcier avec des gemmes pour prendre sa place",
+    "Nouvel événement : le Méga Globe. Un globe géant que tous les joueurs font grossir ensemble jusqu'à ce qu'il explose, avec des récompenses à chaque palier"
+   ]
+  },
+  {
+   "version": "14.20",
+   "versionCode": 105,
+   "date": "2026-12-22",
+   "notes": [
+    "La jauge de puissance devient un bouton rond à côté de FEU, comme les autres boutons (touche-la pour voir ton deck)",
+    "Les pouvoirs en vol reviennent à leur place d'avant"
+   ]
+  },
+  {
+   "version": "14.19",
+   "versionCode": 104,
+   "date": "2026-12-22",
+   "notes": [
+    "Trésors : tous les trésors sont affichés, même ceux à 0, avec ce qu'ils peuvent donner, et les boutons « Ouvrir un » et « Tout ouvrir »",
+    "Cadeaux : choisis combien de trésors offrir d'un coup (de 1 à tout ce que tu as)"
+   ]
+  },
   {
    "version": "14.18",
    "versionCode": 103,
@@ -529,5 +576,5 @@
    ]
   }
  ],
- "minVersion": "14.18"
+ "minVersion": "14.23"
 }
