@@ -310,7 +310,8 @@
         "desc": "Ramasse les récompenses de la route glorieuse !",
         "badge": "NOUVEAU",
         "color": "#e69100",
-        "to": "2026-12-31"
+        "to": "2026-12-31",
+        "cat": "catmxyl767w"
       },
       {
         "id": "msg_261221_2",
@@ -329,7 +330,8 @@
         "name": "Alors ?",
         "desc": "Alors ?",
         "text": "Alors ?",
-        "price": 20
+        "price": 20,
+        "cat": "catmxyl6ruw"
       },
       {
         "id": "msg_261221_3",
@@ -348,7 +350,8 @@
         },
         "name": "Grrr...",
         "desc": "Grrr...",
-        "text": "Grr..."
+        "text": "Grr...",
+        "cat": "catmxyl6ruw"
       },
       {
         "id": "msg_261221_4",
@@ -367,10 +370,45 @@
         },
         "name": "Incroyable !",
         "desc": "Incroyable !",
-        "text": "Incroyable !"
+        "text": "Incroyable !",
+        "cat": "catmxyl6ruw"
+      },
+      {
+        "id": "pack_261222_5",
+        "type": "pack",
+        "from": "2026-12-22",
+        "cur": "gems",
+        "reward": {
+          "chests": [
+            {
+              "type": "echo",
+              "n": 10
+            }
+          ]
+        },
+        "limit": 1,
+        "name": "Pack écho",
+        "desc": "Test le nouveau trésor : l’écho !",
+        "badge": "NOUVEAU",
+        "cat": "catmxyl767w",
+        "color": "#0000ff",
+        "price": 30
       }
     ],
-    "cats": []
+    "cats": [
+      {
+        "id": "catmxyl6ruw",
+        "name": "Messages",
+        "color": "#0000ff",
+        "icon": "msg"
+      },
+      {
+        "id": "catmxyl767w",
+        "name": "Pack",
+        "color": "#179600",
+        "icon": "heart"
+      }
+    ]
   },
   "codes": [
     {
