@@ -17,31 +17,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "cadeau_261221_3",
-      "kind": "gift",
-      "title": "Version 14.8 !",
-      "text": "Pleins de nouveautés !\nProfite des nouvelles récompenses si jointes :",
-      "from": "2026-12-21",
-      "account": true,
-      "reward": {
-        "chests": [
-          {
-            "type": "star",
-            "n": 3
-          },
-          {
-            "type": "castle",
-            "n": 3
-          },
-          {
-            "type": "gold",
-            "n": 1
-          }
-        ],
-        "pass": 50
-      }
     }
   ],
   "events": [
