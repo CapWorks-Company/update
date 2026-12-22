@@ -1,12 +1,22 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.15",
- "versionCode": 100,
- "minVersionCode": 100,
+ "version": "14.16",
+ "versionCode": 101,
+ "minVersionCode": 101,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.16",
+   "versionCode": 101,
+   "date": "2026-12-22",
+   "notes": [
+    "L'Écho fonctionne comme l'Étoile : sa rareté est cachée dès le départ et les échos s'arrêtent tout seuls à sa rareté (de Commune à Mythique)",
+    "Un rond raté n'arrête plus la partie : un autre apparaît ailleurs",
+    "Les trésors Légendaires et Mythiques sont plus rares (Castle, Étoile et Écho)"
+   ]
+  },
   {
    "version": "14.15",
    "versionCode": 100,
@@ -495,5 +505,5 @@
    ]
   }
  ],
- "minVersion": "14.15"
+ "minVersion": "14.16"
 }
