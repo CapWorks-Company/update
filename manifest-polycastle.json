@@ -1,12 +1,21 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.23",
- "versionCode": 108,
- "minVersionCode": 108,
+ "version": "14.24",
+ "versionCode": 109,
+ "minVersionCode": 109,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.24",
+   "versionCode": 109,
+   "date": "2026-12-22",
+   "notes": [
+    "Correction : après l'ouverture d'un Globe, l'écran des récompenses ne s'affiche plus coincé dans la fenêtre « Mes Globes »",
+    "Correction : dans la boutique, un Globe s'appelle bien « Globe » (et plus « Étoile »)"
+   ]
+  },
   {
    "version": "14.23",
    "versionCode": 108,
@@ -576,5 +585,5 @@
    ]
   }
  ],
- "minVersion": "14.23"
+ "minVersion": "14.24"
 }
