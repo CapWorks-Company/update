@@ -458,6 +458,28 @@
         "cat": "catmxyrkyxh",
         "color": "#0000ff",
         "price": 100
+      },
+      {
+        "id": "pack_261222_9",
+        "type": "pack",
+        "name": "Globe",
+        "from": "2026-12-22",
+        "cur": "gems",
+        "price": 50,
+        "reward": {
+          "gems": 0,
+          "chests": [
+            {
+              "type": "globe",
+              "n": 1
+            }
+          ]
+        },
+        "limit": 1,
+        "desc": "Obtient un globe !",
+        "color": "#17daea",
+        "badge": "NOUVEAU",
+        "cat": "catmxyrkyxh"
       }
     ],
     "cats": [
