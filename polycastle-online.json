@@ -393,6 +393,71 @@
         "cat": "catmxyl767w",
         "color": "#0000ff",
         "price": 30
+      },
+      {
+        "id": "pack_261222_6",
+        "type": "pack",
+        "from": "2026-12-22",
+        "cur": "gems",
+        "reward": {
+          "chests": [
+            {
+              "type": "star",
+              "n": 10
+            }
+          ]
+        },
+        "limit": 1,
+        "name": "10 Étoiles",
+        "desc": "Obtient 10 étoiles !",
+        "badge": "-50%",
+        "cat": "catmxyrkyxh",
+        "color": "#ffff00",
+        "price": 100
+      },
+      {
+        "id": "pack_261222_7",
+        "type": "pack",
+        "from": "2026-12-22",
+        "cur": "gems",
+        "reward": {
+          "gems": 0,
+          "chests": [
+            {
+              "type": "castle",
+              "n": 10
+            }
+          ]
+        },
+        "limit": 1,
+        "name": "10 Castles",
+        "desc": "Obtient 10 castles !",
+        "badge": "-50%",
+        "cat": "catmxyrkyxh",
+        "color": "#707070",
+        "price": 100
+      },
+      {
+        "id": "pack_261222_8",
+        "type": "pack",
+        "from": "2026-12-22",
+        "cur": "gems",
+        "reward": {
+          "gems": 0,
+          "chests": [
+            {
+              "type": "echo",
+              "n": 10
+            }
+          ]
+        },
+        "limit": 1,
+        "name": "10 Échos",
+        "desc": "Obtient 10 échos !",
+        "badge": "-50%",
+        "cat": "catmxyrkyxh",
+        "color": "#0000ff",
+        "price": 100
       }
     ],
     "cats": [
@@ -407,6 +472,12 @@
         "name": "Pack",
         "color": "#179600",
         "icon": "heart"
+      },
+      {
+        "id": "catmxyrkyxh",
+        "name": "Boost",
+        "color": "#8a5ad8",
+        "icon": "bolt"
       }
     ]
   },
