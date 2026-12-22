@@ -1,12 +1,62 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.11",
- "versionCode": 96,
- "minVersionCode": 96,
+ "version": "14.15",
+ "versionCode": 100,
+ "minVersionCode": 100,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.15",
+   "versionCode": 100,
+   "date": "2026-12-22",
+   "notes": [
+    "Nouveau trésor : l'Écho ! Touche les ronds bleus avant qu'ils disparaissent : chaque écho file vers la bulle et la fait grossir. Plus d'échos = plus rare. Touche ensuite la bulle pour l'éclater",
+    "Le Castle tombe du ciel et atterrit dans un fracas de pierres",
+    "L'Étoile apparaît avec un grand zoom"
+   ]
+  },
+  {
+   "version": "14.14",
+   "versionCode": 99,
+   "date": "2026-12-22",
+   "notes": [
+    "Les bâtiments vont maintenant jusqu'au niveau 21, avec de nouvelles couleurs de pierre (marbre, jade, obsidienne, or)",
+    "Après le niveau 12, l'île grandit un niveau de donjon sur deux",
+    "Nouvel écran « Améliorations » sur le donjon : tout ce que chaque niveau apporte, d'un coup d'œil",
+    "Nouveaux bonus de donjon (niveaux 13 à 21) : plus d'or des mines, plus de pillage, et des charges de pouvoir en plus au début des batailles",
+    "Le Castle disparaît d'un coup et s'effondre en ruines, comme le donjon en bataille"
+   ]
+  },
+  {
+   "version": "14.13",
+   "versionCode": 98,
+   "date": "2026-12-22",
+   "notes": [
+    "Étoiles en bataille : une à 50 %, une à 75 %, une à 100 % de destruction (repères sur la barre)",
+    "Transitions animées : de grandes portes de château se ferment et s'ouvrent quand tu trouves un adversaire, au début des combats et au retour au village",
+    "Quand personne n'est en ligne, ton adversaire est révélé comme un vrai joueur avant le combat",
+    "Équilibrage : Division, Nuée, Pluie de bombes, Géant, Méga-impact et les pouvoirs qui ajoutent des coups sont beaucoup moins forts",
+    "12 nouveaux missiles : Piano à queue, Ananas grenade, Stalactite, Bombe aimant, Bouilloire, Balle rebondissante, Ballon de foot, Couronne royale, Avion en papier, Boule à neige, Geyser et Grosse cloche",
+    "4 nouveaux types d'événements : Mémoire, Machine à sous, Ballons et Coffre-fort",
+    "12 nouvelles traînées de tir dans la boutique",
+    "Le Castle est maintenant ton vrai donjon en 3D : des fissures réalistes s'étendent à chaque coup, et il s'effondre comme en bataille en laissant sa trace au sol"
+   ]
+  },
+  {
+   "version": "14.12",
+   "versionCode": 97,
+   "date": "2026-12-21",
+   "notes": [
+    "Tous tes sorts sont maintenant dans la barre de sorts en combat : fais-la glisser du doigt comme les missiles",
+    "Nouveau son de récompense, fait avec de vrais enregistrements",
+    "Combats plus vivants : onde de choc, éclats et étincelles à chaque explosion, éclat au lancer, missiles rares qui brillent de leur rareté en vol, cercle magique sous chaque sort",
+    "8 nouveaux missiles : Boule de bowling, Maïs éclaté, Lanterne céleste, Boulets enchaînés, Pot de miel, Étoile de mer, Yoyo géant et Bombe à ressort",
+    "10 nouveaux sorts : Pics de terre, Éruption, Boule de foudre, Pluie de cristaux, Lames de vent, Pluie d'enclumes, Feu d'artifice, Racines, Parade fantôme et Frappe solaire",
+    "4 nouveaux pouvoirs (Ricochet, Feu d'artifice, Marteau géant, Essaim) et 3 nouveaux contre-pouvoirs (Nuage, Mur de pierre, Ralenti)"
+   ]
+  },
   {
    "version": "14.11",
    "versionCode": 96,
@@ -445,5 +495,5 @@
    ]
   }
  ],
- "minVersion": "14.11"
+ "minVersion": "14.15"
 }
