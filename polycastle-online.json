@@ -17,6 +17,31 @@
           }
         ]
       }
+    },
+    {
+      "id": "cadeau_261221_3",
+      "kind": "gift",
+      "title": "Version 14.8 !",
+      "text": "Pleins de nouveautés !\nProfite des nouvelles récompenses si jointes :",
+      "from": "2026-12-21",
+      "account": true,
+      "reward": {
+        "chests": [
+          {
+            "type": "star",
+            "n": 3
+          },
+          {
+            "type": "castle",
+            "n": 3
+          },
+          {
+            "type": "gold",
+            "n": 1
+          }
+        ],
+        "pass": 50
+      }
     }
   ],
   "events": [
@@ -199,6 +224,53 @@
         ]
       },
       "text": "Des cadeaux sont cachés dans ton village !"
+    },
+    {
+      "id": "megaglobe_261222",
+      "kind": "megaglobe",
+      "title": "Méga Globe de noël",
+      "subtitle": "Le Mega-Globe de noël 2026 !",
+      "icon": "fire",
+      "color": "#3ad86a",
+      "from": "2026-12-22",
+      "to": "2027-01-31",
+      "text": "Le Méga Globe grossit à chaque Globe ouvert par n'importe quel joueur. Au dernier palier, il explose et tout le monde gagne !",
+      "community": {
+        "metric": "win",
+        "tiers": [
+          {
+            "at": 150,
+            "reward": {
+              "chests": [
+                {
+                  "type": "star",
+                  "n": 1
+                }
+              ],
+              "gems": 50
+            }
+          },
+          {
+            "at": 225,
+            "reward": {
+              "gold": 20000
+            }
+          },
+          {
+            "at": 300,
+            "reward": {
+              "gems": 300,
+              "chests": [
+                {
+                  "type": "legend",
+                  "n": 1
+                }
+              ]
+            }
+          }
+        ],
+        "need": 0
+      }
     }
   ],
   "shop": {
@@ -433,28 +505,6 @@
         "cat": "catmxyrkyxh",
         "color": "#0000ff",
         "price": 100
-      },
-      {
-        "id": "pack_261222_9",
-        "type": "pack",
-        "name": "Globe",
-        "from": "2026-12-22",
-        "cur": "gems",
-        "price": 50,
-        "reward": {
-          "gems": 0,
-          "chests": [
-            {
-              "type": "globe",
-              "n": 1
-            }
-          ]
-        },
-        "limit": 1,
-        "desc": "Obtient un globe !",
-        "color": "#17daea",
-        "badge": "NOUVEAU",
-        "cat": "catmxyrkyxh"
       }
     ],
     "cats": [
