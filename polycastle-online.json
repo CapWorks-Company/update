@@ -579,18 +579,6 @@
       "note": "Noël 2026",
       "from": "2026-12-01",
       "to": "2026-12-31"
-    },
-    {
-      "reward": {
-        "chests": [
-          {
-            "type": "globe",
-            "n": 3
-          }
-        ]
-      },
-      "h": "1tltao9",
-      "account": true
     }
   ]
 }
