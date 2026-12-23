@@ -46,99 +46,6 @@
   ],
   "events": [
     {
-      "id": "avent2026",
-      "kind": "calendar",
-      "title": "Calendrier de Noël",
-      "subtitle": "Un cadeau chaque jour jusqu'au 31 décembre !",
-      "icon": "gift",
-      "color": "#c83a3a",
-      "from": "2026-12-20",
-      "to": "2026-12-31",
-      "days": [
-        {
-          "reward": {
-            "gems": 20
-          }
-        },
-        {
-          "reward": {
-            "gold": 10000
-          }
-        },
-        {
-          "reward": {
-            "chests": [
-              {
-                "type": "silver",
-                "n": 1
-              }
-            ]
-          }
-        },
-        {
-          "reward": {
-            "gems": 20
-          }
-        },
-        {
-          "reward": {
-            "gold": 25000
-          }
-        },
-        {
-          "reward": {
-            "chests": [
-              {
-                "type": "silver",
-                "n": 1
-              }
-            ]
-          }
-        },
-        {
-          "reward": {
-            "gems": 20
-          }
-        },
-        {
-          "reward": {
-            "gold": 40000
-          }
-        },
-        {
-          "reward": {
-            "chests": [
-              {
-                "type": "gold",
-                "n": 1
-              }
-            ]
-          }
-        },
-        {
-          "reward": {
-            "gems": 20
-          }
-        },
-        {
-          "reward": {
-            "gold": 55000
-          }
-        },
-        {
-          "reward": {
-            "gems": 100,
-            "chests": [
-              {
-                "type": "legend",
-                "n": 1
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
       "id": "defis2026_1",
       "kind": "challenge",
       "title": "Défis d'hiver",
@@ -271,6 +178,29 @@
         ],
         "need": 0
       }
+    },
+    {
+      "id": "countdown_261223",
+      "kind": "countdown",
+      "title": "Grand cadeau de noël",
+      "subtitle": "Ouvre un gros cadeau le 25 !",
+      "icon": "gift",
+      "color": "#ff4a5a",
+      "from": "2026-12-01",
+      "to": "2026-12-31",
+      "countdown": {
+        "at": "2026-12-25T07:00",
+        "chests": [
+          {
+            "type": "random",
+            "n": 30
+          }
+        ],
+        "gold": 5000,
+        "pass": 300,
+        "gems": 100
+      },
+      "text": "Ouvre un énoorme cadeau le 25 décembre 2026 !"
     }
   ],
   "shop": {
