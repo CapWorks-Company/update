@@ -1,12 +1,40 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.28",
- "versionCode": 113,
- "minVersionCode": 113,
+ "version": "14.31",
+ "versionCode": 116,
+ "minVersionCode": 116,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.31",
+   "versionCode": 116,
+   "date": "2026-12-24",
+   "notes": [
+    "Machine à brouillard : le brouillard couvre une zone 2 fois plus grande et dure jusqu'à la destruction de la machine"
+   ]
+  },
+  {
+   "version": "14.30",
+   "versionCode": 115,
+   "date": "2026-12-24",
+   "notes": [
+    "3 nouveaux modes : Pluie de cadeaux, Brouillard et Riposte+ (entre dans ta tourelle et abats le missile ennemi !)",
+    "Les modes se choisissent maintenant dans une liste déroulante"
+   ]
+  },
+  {
+   "version": "14.29",
+   "versionCode": 114,
+   "date": "2026-12-24",
+   "notes": [
+    "Tempête : la foudre ne frappe plus jamais le donjon. 1 fois sur 5, il catalyse l'orage : le prochain tir sur son île fait +50 % de dégâts",
+    "Fini les égalités faciles : à étoiles et % égaux, celui qui a fait le plus de dégâts gagne",
+    "Historique des parties : les 50 dernières batailles avec étoiles, destruction et mode (bouton « Historique » dans Attaquer)",
+    "Les bots n'utilisent plus que les messages par défaut"
+   ]
+  },
   {
    "version": "14.28",
    "versionCode": 113,
@@ -627,5 +655,5 @@
    ]
   }
  ],
- "minVersion": "14.28"
+ "minVersion": "14.31"
 }
