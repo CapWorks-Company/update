@@ -1,12 +1,22 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.31",
- "versionCode": 116,
- "minVersionCode": 116,
+ "version": "14.32",
+ "versionCode": 117,
+ "minVersionCode": 117,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.32",
+   "versionCode": 117,
+   "date": "2026-12-24",
+   "notes": [
+    "Les modes de jeu se jouent en ligne contre de vrais joueurs (20 s de recherche, sinon un bot)",
+    "Riposte+ en ligne : abats le missile de ton adversaire depuis ta tourelle",
+    "Le jeu ne se ferme plus en cas d'erreur, et affiche la cause au démarrage suivant"
+   ]
+  },
   {
    "version": "14.31",
    "versionCode": 116,
@@ -655,5 +665,5 @@
    ]
   }
  ],
- "minVersion": "14.31"
+ "minVersion": "14.32"
 }
