@@ -1,12 +1,33 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.24",
- "versionCode": 109,
- "minVersionCode": 109,
+ "version": "14.26",
+ "versionCode": 111,
+ "minVersionCode": 111,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.26",
+   "versionCode": 111,
+   "date": "2026-12-24",
+   "notes": [
+    "Méga Globe : en touchant l'objectif, on voit le vrai défi de l'événement (victoires, étoiles, trésors…), et plus toujours « ouvrir des Globes »"
+   ]
+  },
+  {
+   "version": "14.25",
+   "versionCode": 110,
+   "date": "2026-12-23",
+   "notes": [
+    "Le deck, les pouvoirs et les contre-pouvoirs sont retirés du jeu",
+    "Globe : les joueurs sont rangés en deux colonnes à côté du globe, plus rien ne se superpose ; « Inviter » et « Annuler » marchent à tous les coups",
+    "Plus de petites cases blanches de niveau devant les bâtiments",
+    "Économie : tous les niveaux du donjon et des bâtiments peuvent maintenant être payés avec des coffres au niveau max (certains étaient impossibles)",
+    "Plein de nouveaux effets : poussière dorée et feuilles qui volent sur l'île, reflets sur les fenêtres et les offres, étincelles sur les trésors et les compteurs",
+    "Les oiseaux ont de vraies ailes (plus de fines couches blanches)"
+   ]
+  },
   {
    "version": "14.24",
    "versionCode": 109,
@@ -585,5 +606,5 @@
    ]
   }
  ],
- "minVersion": "14.24"
+ "minVersion": "14.26"
 }
