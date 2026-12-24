@@ -1,12 +1,33 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.26",
- "versionCode": 111,
- "minVersionCode": 111,
+ "version": "14.28",
+ "versionCode": 113,
+ "minVersionCode": 113,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-22",
  "updates": [
+  {
+   "version": "14.28",
+   "versionCode": 113,
+   "date": "2026-12-24",
+   "notes": [
+    "En combat, touche le nom de l'adversaire : envoie-lui une demande d'ami et vois si c'est un vrai joueur ou un bot",
+    "La fenêtre Attaquer ne se superpose plus : la bande « Arsenal » est retirée"
+   ]
+  },
+  {
+   "version": "14.27",
+   "versionCode": 112,
+   "date": "2026-12-24",
+   "notes": [
+    "5 nouveaux modes de jeu (Attaquer → Modes) : Éclair, Chaos, Tempête, Miroir et Un seul missile",
+    "Tu peux offrir des pièces d'or à tes amis (dans les cadeaux)",
+    "Invitations aux Globes : une petite fenêtre apparaît, comme pour un combat amical",
+    "Les invitations (combat amical, Globe) arrivent beaucoup plus vite, et en notification quand le jeu est fermé",
+    "Les étoiles du bouton ATTAQUER scintillent à des endroits différents à chaque fois"
+   ]
+  },
   {
    "version": "14.26",
    "versionCode": 111,
@@ -606,5 +627,5 @@
    ]
   }
  ],
- "minVersion": "14.26"
+ "minVersion": "14.28"
 }
