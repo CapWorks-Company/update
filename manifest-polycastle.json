@@ -1,12 +1,65 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.32",
- "versionCode": 117,
- "minVersionCode": 117,
+ "version": "14.36",
+ "versionCode": 121,
+ "minVersionCode": 121,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
- "date": "2026-12-22",
+ "date": "2026-12-26",
  "updates": [
+  {
+   "version": "14.36",
+   "versionCode": 121,
+   "date": "2026-12-26",
+   "notes": [
+    "Nouveau bâtiment : la Tour des stratèges, qui débloque 30 capacités (Calcul, Vision, Vision calculée, Repère, Alerte, Espion…)",
+    "Dans un combat sans mode, active une capacité : elle dure tout le combat",
+    "Chaque mode a son ambiance : vrai orage pour Tempête, ciel noir et sol gris pour Gravité lunaire, lune de sang et chauves-souris pour Vampire, étoiles filantes pour Pluie de météores…",
+    "Le mode du combat s'affiche à l'écran",
+    "Notifications : combats amicaux avec le nom du mode, demandes d'amis, cadeaux, constructions et améliorations terminées, recherches finies, mines pleines, nouveaux événements",
+    "Un petit château blanc dans les notifications",
+    "Les drapeaux flottent dans le sens du vent",
+    "L'écran Attaquer : le bouton Historique ne touche plus le bouton de fermeture"
+   ]
+  },
+  {
+   "version": "14.35",
+   "versionCode": 120,
+   "date": "2026-12-26",
+   "notes": [
+    "Événements de saison : Halloween, Noël, Pâques et l'été décorent les îles",
+    "Noël : sapins décorés et cadeaux sous les sapins ennemis, à détruire pour gagner de l'or et des gemmes",
+    "Halloween : citrouilles lumineuses et chauves-souris ; Pâques : œufs peints ; l'été : ballons, pastèques et parasols",
+    "8 nouveaux missiles : Sucre d'orge, Papillote, Œuf surprise, Chaudron, Flocon géant, Balai de sorcière, Boule de Noël, Ballon de plage",
+    "6 nouveaux sorts : Traîneau magique, Chasse aux œufs, Aurore boréale, Ronde des sorcières, Pluie de bonbons, Lanternes célestes",
+    "Paramètres : choisis le décor de fête (l'or ne tombe qu'à la vraie saison)"
+   ]
+  },
+  {
+   "version": "14.34",
+   "versionCode": 119,
+   "date": "2026-12-25",
+   "notes": [
+    "Les bâtiments ne « respirent » plus",
+    "Écran d'attente plus simple, sans mini-jeu"
+   ]
+  },
+  {
+   "version": "14.33",
+   "versionCode": 118,
+   "date": "2026-12-25",
+   "notes": [
+    "7 nouveaux modes (15 au total) : Gravité lunaire, Mort subite, Missiles géants, Vampire, Roulette, Pluie de météores et Turbo",
+    "Nouvel écran des modes, avec un mode du jour qui rapporte deux fois plus d'or",
+    "Défie n'importe quel ami dans le mode de ton choix",
+    "Chaque niveau de bâtiment se voit, et tous les bâtiments s'animent",
+    "Nouvelle transition VS au lancement d'une attaque",
+    "Mini-jeu des étincelles pendant l'attente d'un adversaire",
+    "Riposte+ plus difficile : 6 flèches, leurres et missile qui esquive",
+    "Sons réels : donjon détruit, pièces, gemmes et cartes",
+    "Confirmation avant « Ouvrir tout », et le compteur d'ouvriers montre ceux qui travaillent"
+   ]
+  },
   {
    "version": "14.32",
    "versionCode": 117,
@@ -665,5 +718,5 @@
    ]
   }
  ],
- "minVersion": "14.32"
+ "minVersion": "14.34"
 }
