@@ -466,10 +466,12 @@
     },
     {
       "reward": {
-        "gems": 100,
-        "gold": 1000,
-        "pass": 30,
+        "gems": 50,
         "chests": [
+          {
+            "type": "echo",
+            "n": 1
+          },
           {
             "type": "star",
             "n": 1
@@ -477,17 +479,15 @@
           {
             "type": "castle",
             "n": 1
-          },
-          {
-            "type": "echo",
-            "n": 1
           }
-        ]
+        ],
+        "gold": 200,
+        "pass": 60
       },
-      "h": "1o0atad",
-      "note": "Noël 2026",
-      "from": "2026-12-01",
-      "to": "2026-12-31"
+      "h": "4earwu",
+      "note": "Anniversaire d’Hugo",
+      "to": "2026-12-28",
+      "from": "2026-12-27"
     }
   ]
 }
