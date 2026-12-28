@@ -1,12 +1,76 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.36",
- "versionCode": 121,
- "minVersionCode": 121,
+ "version": "14.42",
+ "versionCode": 127,
+ "minVersionCode": 127,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
- "date": "2026-12-26",
+ "date": "2026-12-28",
  "updates": [
+  {
+   "version": "14.42",
+   "versionCode": 127,
+   "date": "2026-12-28",
+   "notes": [
+    "Traînées plus réalistes : une fumée douce et continue qui grossit, monte, ralentit et s'efface",
+    "Le feu laisse une flamme jaune qui devient orange puis rouge, suivie d'une fumée noire et de braises",
+    "La fusée laisse une longue traînée blanche avec sa flamme, la glace une brume blanche, la magie des lueurs colorées",
+    "Après un impact, un nuage de poussière ou de fumée monte et se dissipe"
+   ]
+  },
+  {
+   "version": "14.41",
+   "versionCode": 126,
+   "date": "2026-12-28",
+   "notes": [
+    "34 missiles refaits avec plus de détails : boulet en fonte, bombe à mèche allumée, flèche enflammée à plumes, grenade, éclats de glace, pastèque rayée, vraie enclume, bidon de napalm, bélier cerclé de fer, bombe à retardement avec son réveil, ballon de foot, ampoule, torche, théière...",
+    "Chaque famille laisse sa traînée en vol : braises et fumée noire pour le feu, gouttes pour l'eau, givre pour la glace, plumes pour les oiseaux, étincelles pour la magie et l'électricité",
+    "Impacts différents selon le missile : étincelles et éclats de fer, échardes de bois, gerbe d'eau, morceaux de glace, jus et pulpe pour les fruits, éclats de verre, plumes ou laine",
+    "Sorts mis en scène : la neige tombe et le sol gèle, les braises montent et le sol brûle, la foudre frappe autour, un rayon de lumière descend sur les soins, l'eau éclabousse, un brouillard sombre ou des feuilles s'envolent",
+    "Correction : une partie relancée depuis une autre libère bien la mémoire de la précédente"
+   ]
+  },
+  {
+   "version": "14.40",
+   "versionCode": 125,
+   "date": "2026-12-28",
+   "notes": [
+    "Tous les bâtiments sont refaits : vrais toits à deux pans avec leurs tuiles et leur faîtage, portes en planches, fenêtres avec cadres, rebords et volets, colombages, fondations en pierre, tours en pierre avec assises et meurtrières",
+    "Chaque bâtiment a ses détails : enseigne de la taverne, comptoir à pains de la boulangerie, enclume et forge ouverte, wagonnet de la mine, herse du donjon, roues des canons, sacs de sable du bunker, pont et grue de la carrière...",
+    "Plus rien ne flotte : les orbes et cristaux reposent sur des supports, les toits sont tenus par des poteaux",
+    "La fumée sort maintenant des vraies cheminées"
+   ]
+  },
+  {
+   "version": "14.39",
+   "versionCode": 124,
+   "date": "2026-12-28",
+   "notes": [
+    "Le coffre est refait : un vrai coffre au trésor en planches, avec un couvercle arrondi posé dessus, des sangles en fer (puis en argent et en or aux niveaux élevés), une serrure, des poignées, et des piles de pièces et des lingots devant",
+    "Le coffre, la banque et l'infirmerie ne fument plus (ils n'ont pas de cheminée)"
+   ]
+  },
+  {
+   "version": "14.38",
+   "versionCode": 123,
+   "date": "2026-12-28",
+   "notes": [
+    "Spectateur en direct : quand un ami joue, un bouton « Regarder » rouge apparaît dans ta liste d'amis pour suivre son combat en direct (désactivable dans les paramètres : « Combats en direct »)",
+    "Riposte+ : les missiles ne sont plus ralentis",
+    "12 nouvelles décorations : chemin pavé, banc, haie taillée, topiaire, meule de foin, cadran solaire, balançoire, panneau, rocaille, pique-nique, bain d'oiseaux et pergola",
+    "Les habitants se promènent entre tes bâtiments (et sur les chemins pavés), s'arrêtent, regardent autour d'eux et font coucou ; ils sautent de joie après une victoire et baissent la tête après une défaite",
+    "Bâtiments refaits : vrais toits à deux pans posés sur les murs, plus aucun objet qui flotte, arche du portail en pierres jointes, pièces posées sur le coffre",
+    "Boutique : les images des bâtiments et décorations restent dans leur case"
+   ]
+  },
+  {
+   "version": "14.37",
+   "versionCode": 122,
+   "date": "2026-12-28",
+   "notes": [
+    "Correction : ouvrir un cadeau de pièces d'or envoyé par un ami ne provoque plus d'erreur"
+   ]
+  },
   {
    "version": "14.36",
    "versionCode": 121,
