@@ -1,12 +1,62 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.42",
- "versionCode": 127,
- "minVersionCode": 127,
+ "version": "14.47",
+ "versionCode": 132,
+ "minVersionCode": 132,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-28",
  "updates": [
+  {
+   "version": "14.47",
+   "versionCode": 132,
+   "date": "2026-12-28",
+   "notes": [
+    "10 nouveaux missiles : Pomme de pin, Coquillage, Coupe d'or, Sablier, Champignon, Tambour de guerre, Lustre, Coffre-fort, Glaçon géant, Poisson-globe",
+    "10 nouveaux sorts : Arc-en-ciel, Glacier, Tourbillon, Ruée des taureaux, Pied du géant, Pluie de pétales, Faille du vide, Pluie acide, Double tornade, Baleine céleste",
+    "10 nouveaux bâtiments : Tour à harpons, Batterie de fusées, Miroir solaire, Canon de glace, Totem du tonnerre, Verger, Géode, Bibliothèque, Trésorerie, Fontaine de jouvence",
+    "10 nouvelles capacités : Orfèvre, Vigie, Sismographe, Éclaireur, Chronomètre, Démolisseur, Gemmologue, Chasseur de trésor, Légende, Magnat (la Tour des stratèges va maintenant jusqu'à 40)",
+    "10 nouveaux modes : Nuit noire, Blizzard, Forteresse, Précision, Séisme, Source de vie, Ouragan, Arsenal, Réaction en chaîne, Gravité lourde"
+   ]
+  },
+  {
+   "version": "14.46",
+   "versionCode": 131,
+   "date": "2026-12-28",
+   "notes": [
+    "Notifications des mines : plus de spam ! Le rappel arrive quand toutes tes mines sont pleines, au plus tôt 3 h après avoir quitté le jeu, et au maximum une fois toutes les 8 h"
+   ]
+  },
+  {
+   "version": "14.45",
+   "versionCode": 130,
+   "date": "2026-12-28",
+   "notes": [
+    "Nouvelle rareté Ultra pour les trésors (très rare) : Castle, Étoile et Écho peuvent devenir Ultra, avec de grosses récompenses",
+    "Castle : les fissures sont maintenant sur les murs du château, en relief, et suivent ses mouvements",
+    "Globe : plus de petit chiffre sur le globe qui tourne, et il ne se transforme plus en coffre : les récompenses arrivent directement",
+    "Correction : celui qui a trouvé le Globe reçoit bien la récompense de sa vraie rareté (avant, toujours commune)"
+   ]
+  },
+  {
+   "version": "14.44",
+   "versionCode": 129,
+   "date": "2026-12-28",
+   "notes": [
+    "Correction : ouvrir un coffre qui contient une carte de la rareté la plus haute ne provoque plus d'erreur"
+   ]
+  },
+  {
+   "version": "14.43",
+   "versionCode": 128,
+   "date": "2026-12-28",
+   "notes": [
+    "Nouveau réglage « Qualité graphique » dans les paramètres : Basse (fluide), Moyenne (comme avant, par défaut) ou Énorme (tous les détails et la fumée réaliste)",
+    "Basse : bâtiments simplifiés, image 3D en plus basse résolution, 4 habitants, moins de fumée et d'effets",
+    "Gros gain de fluidité : les bâtiments hors de l'écran ne sont plus dessinés, la fumée réaliste coûte 4 fois moins cher",
+    "Correction : l'écran VS ne saute plus et ne bugue plus pendant le chargement du combat"
+   ]
+  },
   {
    "version": "14.42",
    "versionCode": 127,
