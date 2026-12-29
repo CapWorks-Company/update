@@ -1,12 +1,41 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.47",
- "versionCode": 132,
- "minVersionCode": 132,
+ "version": "14.50",
+ "versionCode": 135,
+ "minVersionCode": 135,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "updates": [
+  {
+   "version": "14.50",
+   "versionCode": 135,
+   "date": "2026-12-29",
+   "notes": [
+    "Boutique : les catégories des Offres sont maintenant dans une colonne à gauche, chacune avec son icône, son nom dans sa couleur et le nombre d'articles"
+   ]
+  },
+  {
+   "version": "14.49",
+   "versionCode": 134,
+   "date": "2026-12-29",
+   "notes": [
+    "Boutique : les articles peuvent être mis en avant avec un cadre doré qui brille",
+    "Boutique : ancien prix barré, couleur d'étiquette et motif de carte (étoiles, rayures, points, vagues)",
+    "Boutique : les articles s'affichent dans l'ordre choisi dans PolyCastle Online, et le compte à rebours d'une vente flash passe avant le reste"
+   ]
+  },
+  {
+   "version": "14.48",
+   "versionCode": 133,
+   "date": "2026-12-29",
+   "notes": [
+    "Chaque amélioration change la matière des bâtiments (grès, ocre, granit rose, ardoise… jusqu'à l'or royal), même en qualité basse",
+    "En qualité basse, les bâtiments gardent aussi leur socle, leurs piliers et des pierres qui montrent leur niveau",
+    "En bataille, le donjon se fissure de plus en plus quand il perd sa vie, sur ses murs et ses tours",
+    "L'étiquette « Nouveau » a disparu des modes de jeu"
+   ]
+  },
   {
    "version": "14.47",
    "versionCode": 132,
