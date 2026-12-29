@@ -1,12 +1,49 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.50",
- "versionCode": 135,
- "minVersionCode": 135,
+ "version": "14.53",
+ "versionCode": 138,
+ "minVersionCode": 138,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-29",
  "updates": [
+  {
+   "version": "14.53",
+   "versionCode": 138,
+   "date": "2026-12-29",
+   "notes": [
+    "Le Grimoire : chaque carte montée au niveau 12 s'écrit dans un vrai livre qui s'ouvre et dont on tourne les pages",
+    "Grimoire complet : la salle secrète s'ouvre avec un code de 10 runes, différent sur chaque téléphone, et des indices cachés dans les pages",
+    "Voyage sur l'océan jusqu'à Cityca, The Next Island : une île futuriste toute neuve où l'or et les bâtiments repartent de zéro (les gemmes sont partagées)",
+    "Cityca : 21 nouveaux bâtiments, 10 missiles et 8 sorts, et un mode histoire de 300 niveaux où il faut détruire le Cœur d'énergie",
+    "Une icône d'île permet ensuite de passer d'une île à l'autre",
+    "« Mon village » : toutes les cartes ont la même taille",
+    "« Ouvrir tout » : plus de question avant, le bouton Annuler est pendant l'ouverture et garde les trésors restants",
+    "La jauge de tir avance à vitesse constante"
+   ]
+  },
+  {
+   "version": "14.52",
+   "versionCode": 137,
+   "date": "2026-12-29",
+   "notes": [
+    "Les reflets de lumière restent dans leur carte, comme sur les cartes de collection : offres, boutons dorés et rubans de titre",
+    "Un article mis en avant a maintenant son propre bord doré qui brille, sans dépasser de la carte",
+    "« Encore 1 sur 1 » n'apparaît plus quand un seul achat est possible"
+   ]
+  },
+  {
+   "version": "14.51",
+   "versionCode": 136,
+   "date": "2026-12-29",
+   "notes": [
+    "Mode Arsenal plus solide : on ne vise plus jamais avec un missile vide, et les images des 120 missiles ne remplissent plus la mémoire",
+    "Offres : la colonne des catégories défile quand il y en a beaucoup",
+    "Offres : un message de bataille n'affiche plus de récompense dans son contenu, seulement le message",
+    "La roue des mines d'or tourne enfin sur son axe",
+    "Une animation sur chaque bâtiment qui n'en avait pas : oiseaux, papillons, poules, pioche, reflets d'or, bulles, aiguilles de l'horloge, ronds dans l'eau…"
+   ]
+  },
   {
    "version": "14.50",
    "versionCode": 135,
