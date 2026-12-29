@@ -283,11 +283,11 @@
             }
           ]
         },
-        "name": "Alors ?",
-        "desc": "Alors ?",
+        "desc": "Débloque : \"Alors ?\"",
         "text": "Alors ?",
         "price": 20,
-        "cat": "catmxyl6ruw"
+        "cat": "catmxyl6ruw",
+        "name": "Alors"
       },
       {
         "id": "msg_261221_3",
@@ -304,10 +304,10 @@
             }
           ]
         },
-        "name": "Grrr...",
-        "desc": "Grrr...",
+        "name": "Grrr",
         "text": "Grr...",
-        "cat": "catmxyl6ruw"
+        "cat": "catmxyl6ruw",
+        "desc": "Débloque : \"Grrr...\""
       },
       {
         "id": "msg_261221_4",
@@ -324,31 +324,10 @@
             }
           ]
         },
-        "name": "Incroyable !",
-        "desc": "Incroyable !",
+        "desc": "Debloque : \"Incroyable !\"",
         "text": "Incroyable !",
-        "cat": "catmxyl6ruw"
-      },
-      {
-        "id": "pack_261222_5",
-        "type": "pack",
-        "from": "2026-12-22",
-        "cur": "gems",
-        "reward": {
-          "chests": [
-            {
-              "type": "echo",
-              "n": 10
-            }
-          ]
-        },
-        "limit": 1,
-        "name": "Pack écho",
-        "desc": "Test le nouveau trésor : l’écho !",
-        "badge": "NOUVEAU",
-        "cat": "catmxyl767w",
-        "color": "#0000ff",
-        "price": 30
+        "cat": "catmxyl6ruw",
+        "name": "Incroyable"
       },
       {
         "id": "pack_261222_6",
@@ -363,13 +342,13 @@
             }
           ]
         },
-        "limit": 1,
         "name": "10 Étoiles",
         "desc": "Obtient 10 étoiles !",
         "badge": "-50%",
         "cat": "catmxyrkyxh",
         "color": "#ffff00",
-        "price": 100
+        "price": 100,
+        "limit": 0
       },
       {
         "id": "pack_261222_7",
@@ -385,13 +364,13 @@
             }
           ]
         },
-        "limit": 1,
         "name": "10 Castles",
         "desc": "Obtient 10 castles !",
         "badge": "-50%",
         "cat": "catmxyrkyxh",
         "color": "#707070",
-        "price": 100
+        "price": 100,
+        "limit": 0
       },
       {
         "id": "pack_261222_8",
@@ -407,13 +386,33 @@
             }
           ]
         },
-        "limit": 1,
         "name": "10 Échos",
         "desc": "Obtient 10 échos !",
         "badge": "-50%",
         "cat": "catmxyrkyxh",
         "color": "#0000ff",
-        "price": 100
+        "price": 100,
+        "limit": 0
+      },
+      {
+        "id": "msg_261229_8",
+        "type": "msg",
+        "from": "2026-12-29",
+        "cur": "gems",
+        "reward": {
+          "gems": 0,
+          "chests": [
+            {
+              "type": "star",
+              "n": 2
+            }
+          ]
+        },
+        "desc": "Débloque : \"@#&% !\"",
+        "cat": "catmxyl6ruw",
+        "text": "@#&% !",
+        "price": 100,
+        "name": "Gros mot"
       }
     ],
     "cats": [
