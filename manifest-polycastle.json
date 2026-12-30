@@ -1,12 +1,21 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.6",
- "versionCode": 149,
- "minVersionCode": 149,
+ "version": "15.7",
+ "versionCode": 150,
+ "minVersionCode": 150,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-30",
  "updates": [
+  {
+   "version": "15.7",
+   "versionCode": 150,
+   "date": "2026-12-30",
+   "notes": [
+    "Correction : l'image redevient nette et le jeu ne saccade plus (la résolution automatique de la 15.6 est retirée)",
+    "Les très grosses bases restent en qualité normale en bataille"
+   ]
+  },
   {
    "version": "15.6",
    "versionCode": 149,

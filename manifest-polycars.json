@@ -1,0 +1,58 @@
+{
+ "app": "polycars",
+ "name": "Poly Cars",
+ "version": "2.3",
+ "versionCode": 12,
+ "minVersionCode": 12,
+ "minVersion": "2.3",
+ "url": "https://capworks.pages.dev/capplays/f/poly-cars",
+ "date": "2026-12-30",
+ "updates": [
+  {
+   "version": "2.3",
+   "versionCode": 12,
+   "date": "2026-12-30",
+   "notes": [
+    "Nouvelle icône adaptée à Android : plus de cadre blanc autour"
+   ]
+  },
+  {
+   "version": "2.2",
+   "versionCode": 11,
+   "date": "2026-12-30",
+   "notes": [
+    "Physique réelle : pneus, transfert de masse, frein à main qui bloque les roues arrière, vrai dérapage au contre-braquage",
+    "Propulsion, traction et 4×4 se conduisent chacune à leur façon",
+    "Nouveau réglage : aides à la conduite (aucune, sport ou complètes)",
+    "Défis : 23 défis du jour, des défis de la semaine et 11 records de pilote avec médailles",
+    "Turbo Ball : les bots ne marquent presque plus contre leur camp et jouent en équipe",
+    "Les voitures de l'ordinateur reculent quand elles sont bloquées contre un mur"
+   ]
+  },
+  {
+   "version": "2.1",
+   "versionCode": 10,
+   "date": "2026-12-30",
+   "notes": [
+    "Nouveau logo Poly Cars dans le menu et au chargement",
+    "Nouvelle icône de l'application"
+   ]
+  },
+  {
+   "version": "2.0",
+   "versionCode": 9,
+   "date": "2026-12-22",
+   "notes": [
+    "Nouveau mode TURBO BALL : le foot en voiture vu de côté, en ligne, contre les bots ou avec tes amis",
+    "Physique de Sideswipe : la voiture pointe là où tu pointes le joystick, se cabre sur ses roues arrière (stick vers le haut), saut, double saut, flips et turbo dans la direction du nez",
+    "Jeu en ligne sans latence grâce au rollback",
+    "Salles privées jusqu'à 8 personnes : glisse tes amis dans Équipe 1, Visiteurs ou Équipe 2 (1c1, 2c2, 3c1, 3c3…)",
+    "5 grands terrains, toujours avec les cages en hauteur dans les murs : Stade Turbo, Cages très hautes, Grande arène, Petit stade et La Tour",
+    "Paramètres de partie : turbo infini, recharge rapide ou lente au sol, gros ballon, gravité faible, limite de buts…",
+    "Boutique de personnalisation : roues, châssis, turbo, traînée et explosion de but, 30 de chaque, du Commun à l'Ultra",
+    "Objets de Noël en édition limitée jusqu'au 6 janvier",
+    "Nouvel écran CapWorks au démarrage et nouveaux menus"
+   ]
+  }
+ ]
+}
