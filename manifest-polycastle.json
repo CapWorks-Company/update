@@ -1,12 +1,24 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "14.53",
- "versionCode": 138,
- "minVersionCode": 138,
+ "version": "14.54",
+ "versionCode": 139,
+ "minVersionCode": 139,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-29",
  "updates": [
+  {
+   "version": "14.54",
+   "versionCode": 139,
+   "date": "2026-12-29",
+   "notes": [
+    "Le grimoire est beaucoup plus fluide : les pages se préparent à l'avance, plus de saccade en tournant les pages",
+    "Le grimoire reste toujours accessible, et le bouton pour changer d'île se trouve entre la Boutique et les Cartes",
+    "La mine d'or : l'entrée et sa charpente sortent maintenant de la colline au lieu d'être dans la roche",
+    "Le mortier royal : l'anneau suit bien la bouche du canon, et l'antenne du radar a une vraie parabole",
+    "Les codes de développement sont réservés aux comptes administrateurs"
+   ]
+  },
   {
    "version": "14.53",
    "versionCode": 138,
