@@ -1,12 +1,48 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "15.0",
-  "versionCode": 143,
-  "minVersionCode": 143,
+  "version": "15.4",
+  "versionCode": 147,
+  "minVersionCode": 147,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-30",
   "updates": [
+    {
+      "version": "15.4",
+      "versionCode": 147,
+      "date": "2026-12-30",
+      "notes": [
+        "L'écran de chargement montre une vraie partie : une bombe à mi-chemin d'un château de niveau 21, filmée juste derrière elle"
+      ]
+    },
+    {
+      "version": "15.3",
+      "versionCode": 146,
+      "date": "2026-12-30",
+      "notes": [
+        "Nouvel écran de chargement : un énorme rocher en feu fonce sur un château, vu de derrière, avec une pierre qui roule sur la barre jusqu'au château"
+      ]
+    },
+    {
+      "version": "15.2",
+      "versionCode": 145,
+      "date": "2026-12-30",
+      "notes": [
+        "Chaque missile a maintenant sa propre animation, différente de toutes les autres : motif en vol, rotation, balancement, respiration, événement en vol et effet au départ"
+      ]
+    },
+    {
+      "version": "15.1",
+      "versionCode": 144,
+      "date": "2026-12-30",
+      "notes": [
+        "180 nouveautés de plus : 30 missiles, 30 sorts et 30 bâtiments sur Cityca et sur Systars",
+        "Chaque missile a son propre vol : traînée, rotation, balancement et effet au départ (la Comète laisse une longue traînée bleue, la Bombe crache des étincelles, la Fragmentation explose en l'air…)",
+        "Écran des cartes tout animé : cartes en cascade, reflets, aura des cartes rares, cartes prêtes qui rebondissent",
+        "Toutes les listes descendent maintenant jusqu'en bas",
+        "Chaque voyage est différent : heure, météo, baleines, dauphins, bateaux, planètes, comètes, astéroïdes…"
+      ]
+    },
     {
       "version": "15.0",
       "versionCode": 143,
