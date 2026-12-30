@@ -1,12 +1,24 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "14.57",
-  "versionCode": 142,
-  "minVersionCode": 142,
+  "version": "15.0",
+  "versionCode": 143,
+  "minVersionCode": 143,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-30",
   "updates": [
+    {
+      "version": "15.0",
+      "versionCode": 143,
+      "date": "2026-12-30",
+      "notes": [
+        "Poly Castle 15.0 !",
+        "180 nouveautés : 20 missiles, 20 sorts et 20 bâtiments de plus sur chacune des 3 îles",
+        "Le Cœur d'énergie de Cityca devient un gyroscope de lumière : 4 anneaux qui tournent chacun sur leur axe",
+        "Voyage entre les îles bien plus beau : coucher de soleil, nuages et reflets sur l'océan, nébuleuses et planètes vers Systars",
+        "Les nouvelles défenses ripostent avec leur vrai style de tir"
+      ]
+    },
     {
       "version": "14.57",
       "versionCode": 142,
