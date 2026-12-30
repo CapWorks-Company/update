@@ -1,12 +1,35 @@
 {
   "app": "polycastle",
   "name": "Poly Castle",
-  "version": "14.55",
-  "versionCode": 140,
-  "minVersionCode": 140,
+  "version": "14.57",
+  "versionCode": 142,
+  "minVersionCode": 142,
   "url": "https://capworks.pages.dev/capplays/f/poly-castle",
   "date": "2026-12-30",
   "updates": [
+    {
+      "version": "14.57",
+      "versionCode": 142,
+      "date": "2026-12-30",
+      "notes": [
+        "Une énigme résolue efface ses indices du grimoire",
+        "Nouvelle carte du monde, plus propre et sans superposition"
+      ]
+    },
+    {
+      "version": "14.56",
+      "versionCode": 141,
+      "date": "2026-12-30",
+      "notes": [
+        "Nouvelle île : Systars, The Last Island, avec sa Mini-étoile, son histoire avec le capitaine Orion et 20 nouveautés de chaque",
+        "Cityca : 20 nouveaux missiles, 20 sorts et 20 bâtiments",
+        "Chaque île a son grimoire et sa propre énigme",
+        "Carte du monde et voyage entre les îles bien plus intense (touche l'écran pour accélérer !)",
+        "Grimoire : la page tourne en 3D et recouvre les cartes petit à petit",
+        "Victoire : 5 % de chance de gagner un Castle, un Écho ou une Étoile selon l'île",
+        "Boutique : on peut descendre jusqu'en bas de la section Trésors"
+      ]
+    },
     {
       "version": "14.55",
       "versionCode": 140,
