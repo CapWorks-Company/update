@@ -1,12 +1,22 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.14",
- "versionCode": 159,
- "minVersionCode": 159,
+ "version": "15.15",
+ "versionCode": 160,
+ "minVersionCode": 160,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-30",
  "updates": [
+  {
+   "version": "15.15",
+   "versionCode": 160,
+   "date": "2026-12-31",
+   "notes": [
+    "Correction d'un plantage au démarrage",
+    "Les bâtiments et le donjon vont maintenant jusqu'au niveau 12",
+    "Le village est bien plus léger : il tient sur tous les téléphones, même rempli"
+   ]
+  },
   {
    "version": "15.14",
    "versionCode": 159,
