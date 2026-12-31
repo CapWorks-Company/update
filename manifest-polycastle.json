@@ -1,12 +1,34 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.16",
- "versionCode": 161,
- "minVersionCode": 161,
+ "version": "15.18",
+ "versionCode": 163,
+ "minVersionCode": 163,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-30",
  "updates": [
+  {
+   "version": "15.18",
+   "versionCode": 163,
+   "date": "2026-12-31",
+   "notes": [
+    "Bonus du jour : 5 cases à remplir en gagnant des batailles",
+    "3e victoire : un coffre d'or",
+    "5e victoire : un trésor tiré au sort (étoile, château ou orbe), avec 50 % de chances d'en avoir 3 et 20 % d'en avoir 5 !"
+   ]
+  },
+  {
+   "version": "15.17",
+   "versionCode": 162,
+   "date": "2026-12-31",
+   "notes": [
+    "Les mots des emotes (High score, Bravo...) flottent dans les airs, avec des étincelles",
+    "Chaque emote ne s'utilise qu'une fois par bataille",
+    "Les améliorations du donjon se consultent à tout moment",
+    "Une transition : les portes du château s'ouvrent sur ton village",
+    "Le village est plus cohérent : plus de passants géants"
+   ]
+  },
   {
    "version": "15.16",
    "versionCode": 161,
