@@ -1,12 +1,22 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.15",
- "versionCode": 160,
- "minVersionCode": 160,
+ "version": "15.16",
+ "versionCode": 161,
+ "minVersionCode": 161,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-30",
  "updates": [
+  {
+   "version": "15.16",
+   "versionCode": 161,
+   "date": "2026-12-31",
+   "notes": [
+    "Le dernier indice de chaque grimoire apparaît enfin",
+    "Le code ALL est retiré : ceux qui l'ont utilisé retrouvent des montants normaux",
+    "Ton compte peut recevoir des corrections d'un administrateur CapWorks (or, gemmes, cartes, trésors)"
+   ]
+  },
   {
    "version": "15.15",
    "versionCode": 160,
