@@ -1,13 +1,24 @@
 {
  "app": "polycars",
  "name": "Poly Cars",
- "version": "2.3",
- "versionCode": 12,
- "minVersionCode": 12,
+ "version": "2.4",
+ "versionCode": 13,
+ "minVersionCode": 13,
  "minVersion": "2.3",
  "url": "https://capworks.pages.dev/capplays/f/poly-cars",
  "date": "2026-12-30",
  "updates": [
+  {
+   "version": "2.4",
+   "versionCode": 13,
+   "date": "2026-12-31",
+   "notes": [
+    "Vrai dérapage arcade : DÉRAPAGE en tournant, la voiture glisse et se tient au volant",
+    "Braque pour serrer, contre-braque pour élargir, lâche pour le mini-turbo",
+    "Jouable à la manette : stick, gâchettes, B/R1 dérapage, Y nitro, L1 objet, START pause",
+    "Dans les menus, la manette déplace un curseur et A clique"
+   ]
+  },
   {
    "version": "2.3",
    "versionCode": 12,
