@@ -507,5 +507,8 @@
       "from": "2026-12-27"
     }
   ],
-  "settings": {}
+  "settings": {
+    "banner": "Bonne année 2027 !",
+    "bannerColor": "#0000ff"
+  }
 }
