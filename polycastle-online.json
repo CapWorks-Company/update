@@ -17,6 +17,24 @@
           }
         ]
       }
+    },
+    {
+      "id": "cadeau_261231_2",
+      "kind": "gift",
+      "title": "Sortie de la 15.0",
+      "text": "Merci à tout les joueurs !\nPoly Castle évolue en...version 15.0 !\nDes centaines de fonctionnalités et des parties épiques ! \nBonne journée à vous, voici un petit plaisir pour vous :",
+      "from": "2026-12-31",
+      "account": false,
+      "reward": {
+        "gems": 100,
+        "chests": [
+          {
+            "type": "castle",
+            "n": 1,
+            "rar": "4"
+          }
+        ]
+      }
     }
   ],
   "events": [
@@ -488,5 +506,6 @@
       "to": "2026-12-28",
       "from": "2026-12-27"
     }
-  ]
+  ],
+  "settings": {}
 }
