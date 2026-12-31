@@ -1,12 +1,99 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.7",
- "versionCode": 150,
- "minVersionCode": 150,
+ "version": "15.14",
+ "versionCode": 159,
+ "minVersionCode": 159,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-30",
  "updates": [
+  {
+   "version": "15.14",
+   "versionCode": 159,
+   "date": "2026-12-31",
+   "notes": [
+    "Améliorations et corrections"
+   ]
+  },
+  {
+   "version": "15.13",
+   "versionCode": 158,
+   "date": "2026-12-31",
+   "notes": [
+    "Chaque emote de tir a sa propre icône dessinée",
+    "Le bâtiment des emotes change de nom selon l'île : Théâtre royal, Studio néon, Dôme stellaire"
+   ]
+  },
+  {
+   "version": "15.12",
+   "versionCode": 157,
+   "date": "2026-12-31",
+   "notes": [
+    "Nouveau bâtiment : la Scène des emotes, chaque niveau débloque une emote de tir",
+    "30 emotes de tir, 10 par île : High score, Strike, Jackpot, Game Over, Supernova, Atterrissage d'OVNI...",
+    "En bataille, touche un petit rond au-dessus de tes cartes pour ajouter l'emote à ton prochain tir",
+    "High score n'est plus un sort : c'est la première emote de tir"
+   ]
+  },
+  {
+   "version": "15.11",
+   "versionCode": 156,
+   "date": "2026-12-31",
+   "notes": [
+    "En bataille : 6 missiles (les mêmes pour les deux) et 2 sorts tirés parmi tes propres cartes sorts",
+    "Le boulet n'est plus distribué : il arrive seulement quand tu n'as plus de missiles, et les cases vides disparaissent"
+   ]
+  },
+  {
+   "version": "15.10",
+   "versionCode": 155,
+   "date": "2026-12-31",
+   "notes": [
+    "Le donjon débloque désormais les nouveaux missiles (l'atelier donne plus de munitions et de dégâts)",
+    "Pour améliorer le donjon, l'atelier et la fabrique de sorts doivent d'abord être à son niveau",
+    "En bataille, chaque bouton arrive et repart avec une animation"
+   ]
+  },
+  {
+   "version": "15.9.2",
+   "versionCode": 154,
+   "date": "2026-12-31",
+   "notes": [
+    "En bataille : 4 missiles et 2 sorts, en grandes cases",
+    "La barre de cartes plonge vers le bas hors de ta visée et remonte quand c'est à toi de tirer",
+    "Le nom des deux joueurs reste affiché après la distribution des cartes"
+   ]
+  },
+  {
+   "version": "15.9.1",
+   "versionCode": 153,
+   "date": "2026-12-31",
+   "notes": [
+    "High score : de grandes lettres en 3D se dressent sur l'île une par une, comme un STRIKE au bowling !"
+   ]
+  },
+  {
+   "version": "15.9",
+   "versionCode": 152,
+   "date": "2026-12-31",
+   "notes": [
+    "Touche ton or : une plaque en bois descend avec ton or utilisable, ton maximum et ton or total",
+    "L'or au-delà du maximum est gardé en réserve : il remplit tes coffres quand tu dépenses, et déborde en pièces sur le socle du coffre",
+    "Nouveau sort à effet : High score (anneaux dorés pendant le vol, HIGH SCORE ! à l'atterrissage)",
+    "En bataille : 5 missiles et 2 sorts tirés au sort, les mêmes pour l'adversaire, distribués comme des cartes",
+    "Le grimoire s'ouvre comme un vrai livre",
+    "Les décors de fête suivent le vrai calendrier",
+    "Corrections : récompenses de la boîte de réception après une remise à zéro, trésor fantôme après une remise à zéro"
+   ]
+  },
+  {
+   "version": "15.8",
+   "versionCode": 151,
+   "date": "2026-12-30",
+   "notes": [
+    "Nouvelle icône adaptée à Android : plus de cadre blanc autour"
+   ]
+  },
   {
    "version": "15.7",
    "versionCode": 150,
@@ -1022,5 +1109,5 @@
    ]
   }
  ],
- "minVersion": "14.34"
+ "minVersion": "15.8"
 }
