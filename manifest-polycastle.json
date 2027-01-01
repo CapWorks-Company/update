@@ -1,12 +1,22 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.28",
- "versionCode": 173,
- "minVersionCode": 173,
+ "version": "15.29",
+ "versionCode": 174,
+ "minVersionCode": 174,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
- "date": "2026-12-30",
+ "date": "2027-01-01",
  "updates": [
+  {
+   "version": "15.29",
+   "versionCode": 174,
+   "date": "2027-01-01",
+   "notes": [
+    "Chasse au trésor : les coffres pas encore apparus ne bloquent plus le déplacement des bâtiments",
+    "Sorts : plus de limite totale liée au donjon, chaque sort garde sa propre limite",
+    "La bannière d'annonce peut être fermée avec sa croix"
+   ]
+  },
   {
    "version": "15.28",
    "versionCode": 173,
