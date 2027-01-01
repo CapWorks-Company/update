@@ -1,12 +1,113 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.18",
- "versionCode": 163,
- "minVersionCode": 163,
+ "version": "15.28",
+ "versionCode": 173,
+ "minVersionCode": 173,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
  "date": "2026-12-30",
  "updates": [
+  {
+   "version": "15.28",
+   "versionCode": 173,
+   "date": "2027-01-01",
+   "notes": [
+    "5 modes exclusifs, chacun avec son décor : Sous l'océan, Éruption, Au-dessus des nuages, Portails et La chambre géante",
+    "Une confirmation avant d'acheter le Pass d'or ou un coffre cher : plus de gemmes dépensées par erreur",
+    "Beaucoup de nouveaux paramètres : force des vibrations, sons des boutons, musique en combat, économie de batterie, moins de particules, pas de tremblement, grande interface, réduire les animations, mode daltonien, cacher les dégâts",
+    "Le panneau VS au début des combats est fluide"
+   ]
+  },
+  {
+   "version": "15.27",
+   "versionCode": 172,
+   "date": "2027-01-01",
+   "notes": [
+    "Île secrète : chaque bouton part de son côté, à une place complètement au hasard (sans jamais en recouvrir un autre), dans le village, les fenêtres et en bataille"
+   ]
+  },
+  {
+   "version": "15.26",
+   "versionCode": 171,
+   "date": "2027-01-01",
+   "notes": [
+    "Île secrète : tout lague ! Les effets, les explosions, les missiles et le village se figent une fraction de seconde puis sautent",
+    "Parfois, chaque bouton part à une place au hasard pendant un moment, sans jamais se chevaucher"
+   ]
+  },
+  {
+   "version": "15.25",
+   "versionCode": 170,
+   "date": "2027-01-01",
+   "notes": [
+    "Île secrète : à chaque tour, 1 à 3 bâtiments buguent : leurs PV changent, ils se téléportent (parfois à moitié dans un autre : un seul tir peut toucher les deux !) ou se transforment en un bâtiment d'une autre île",
+    "Le donjon clignote puis se téléporte tous les 2 tours",
+    "1 tir sur 5 bugue en vol : il se téléporte plus loin, se dédouble ou se transforme en un autre missile",
+    "Ambiance sonore cassée : la musique saute comme un CD rayé, se coupe et ralentit, et les sons grésillent"
+   ]
+  },
+  {
+   "version": "15.24",
+   "versionCode": 169,
+   "date": "2027-01-01",
+   "notes": [
+    "Île secrète : tout lag ! Les bâtiments sautent de côté, s'étirent, s'aplatissent et se tordent, dans le village comme en bataille",
+    "Les sorts glitchent aussi : étincelles et anneaux roses et cyan, et l'écran tremble"
+   ]
+  },
+  {
+   "version": "15.23",
+   "versionCode": 168,
+   "date": "2026-12-31",
+   "notes": [
+    "Une 4e île secrète… dont personne ne connaît le nom : il glitch sans arrêt",
+    "Pour l'ouvrir : complète les 3 grimoires. Ils s'ouvrent, brillent, envoient leur lumière dans le ciel et ouvrent un portail… à toi de le traverser",
+    "Sur l'île secrète, tout glitch : l'écran, les menus, les messages, les missiles qui sautillent et les explosions",
+    "On y trouve les bâtiments, les missiles et les sorts des 3 îles, et tes cartes gardent leur niveau",
+    "Son propre mode histoire : 30 zones corrompues, 30 gardiens et une voix mystérieuse, l'Écho"
+   ]
+  },
+  {
+   "version": "15.22",
+   "versionCode": 167,
+   "date": "2026-12-31",
+   "notes": [
+    "80 nouveautés : 20 missiles et 20 sorts de plus sur Cityca, et autant sur Systars",
+    "Cityca : Trottinette fusée, Disque dur volant, Bouche d'incendie, Boule à facettes LED, Mégaphone sonique, Robot aspirateur… et des sorts comme Grand embouteillage, Hacker fou ou Livraison express",
+    "Systars : Lune croissante, Fusée d'Orion, Astéroïde doré, Soucoupe pirate, Voile d'aurore, Lune de sang… et des sorts comme Trou noir géant, Danse des planètes ou Colère du soleil",
+    "Chaque nouveau missile a sa propre traînée et ses couleurs"
+   ]
+  },
+  {
+   "version": "15.21",
+   "versionCode": 166,
+   "date": "2026-12-31",
+   "notes": [
+    "Correction : le drapeau du donjon (et tous les drapeaux) ondule calmement, il ne s'affole plus après un long moment de jeu"
+   ]
+  },
+  {
+   "version": "15.20",
+   "versionCode": 165,
+   "date": "2026-12-31",
+   "notes": [
+    "Jackpot : une machine à sous géante en 3D apparaît au-dessus du tir, le levier descend, les rouleaux tournent et s'arrêtent sur 7 7 7, puis les pièces jaillissent !",
+    "La barre du bonus du jour se range tout en bas de l'écran, sous ATTAQUER"
+   ]
+  },
+  {
+   "version": "15.19",
+   "versionCode": 164,
+   "date": "2026-12-31",
+   "notes": [
+    "Chaque missile a enfin la traînée qui lui va : pièces pour la Tirelire, gouttes d'eau pour la Bouteille et le Trident, plumes pour le Poulet et le Pigeon, confettis pour la Pinata, notes pour le Piano, miel pour le Pot de miel…",
+    "Le Harpon, l'Avion en papier, les lances et les flèches volent tout droit, pointe en avant",
+    "Les mots des emotes sont plus grands, plus épais et bien lisibles ; la couronne se pose sur ROYAL",
+    "Les messages ne passent plus devant les emotes",
+    "La barre du bonus du jour est plus discrète et montre ton dernier lot (×1, ×3 ou ×5)",
+    "Les sorts se méritent : il faut 20 cartes pour rechercher un sort commun, jusqu'à 10 pour les plus rares"
+   ]
+  },
   {
    "version": "15.18",
    "versionCode": 163,
