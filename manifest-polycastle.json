@@ -1,12 +1,48 @@
 {
  "app": "polycastle",
  "name": "Poly Castle",
- "version": "15.29",
- "versionCode": 174,
- "minVersionCode": 174,
+ "version": "15.32",
+ "versionCode": 177,
+ "minVersionCode": 177,
  "url": "https://capworks.pages.dev/capplays/f/poly-castle",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "updates": [
+  {
+   "version": "15.32",
+   "versionCode": 177,
+   "date": "2027-01-02",
+   "notes": [
+    "Places dans l'armée comme dans Clash : Soldat 1, Archère 2, Casse-murs 3, Chevalier 5, Sorcier 6, Géant 8",
+    "Les sorts prennent aussi des places : 1 pour rage, gel et bouclier, 2 pour un sort de dégâts (2 places au niveau 1, 12 au dernier niveau)",
+    "On ne peut emporter que les sorts que l'on possède",
+    "En attaque : Terminer est au-dessus de la barre à droite, et Chercher un autre village (100 or) à gauche avant de poser un guerrier"
+   ]
+  },
+  {
+   "version": "15.31",
+   "versionCode": 176,
+   "date": "2027-01-02",
+   "notes": [
+    "Caserne : 3 armées à préparer, sans attente. Les guerriers qui manquent sont achetés au moment d'attaquer",
+    "Places : 2 guerriers au niveau 1 de la caserne, jusqu'à 300 au dernier niveau. Sorts : 1 à 6, avec la fabrique de sorts",
+    "On choisit ses sorts : seuls ceux qui servent aux guerriers (dégâts, rage, gel, bouclier)",
+    "Les murailles sont de retour",
+    "Nouvelle interface d'attaque : toute l'île est visible, butin disponible, barre d'armée qui défile",
+    "Le Théâtre royal et la Caserne ont enfin leur bouton Améliorer"
+   ]
+  },
+  {
+   "version": "15.30",
+   "versionCode": 175,
+   "date": "2027-01-02",
+   "notes": [
+    "Nouveau : l'attaque avec des guerriers ! Construis la Caserne (boutique, Ressources), entraîne tes troupes avec de l'or, puis attaque",
+    "6 guerriers différents sur chaque île : soldats, tireurs, casse-murs, géants, cavaliers et magiciens (Cityca, Systars et l'île secrète ont les leurs)",
+    "Pose tes guerriers autour de l'île ennemie avec le doigt, lance tes sorts sur une petite zone : les ripostes tirent sur tes troupes",
+    "3 minutes, une étoile à 50 %, une pour le donjon, une à 100 %. Or, gemmes et trophées comme une vraie bataille",
+    "Quand un joueur attaque ton village avec ses guerriers, tu peux le regarder en direct, puis revoir l'attaque dans la Caserne (Défenses)"
+   ]
+  },
   {
    "version": "15.29",
    "versionCode": 174,
